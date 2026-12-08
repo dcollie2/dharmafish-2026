@@ -1,0 +1,686 @@
+[
+ {
+  "id": "1",
+  "quote": "<p>Once upon a time in Kazan<br />things ended badly.</p>",
+  "created_at": "2015-09-24 22:45:16.794934",
+  "updated_at": "2015-09-24 22:51:35.150496"
+ },
+ {
+  "id": "2",
+  "quote": "<p>I most abruptly men.</p>",
+  "created_at": "2015-09-24 22:45:35.656828",
+  "updated_at": "2015-09-24 22:51:46.224728"
+ },
+ {
+  "id": "3",
+  "quote": "<p>My god-forsaken wah won&rsquo;t squeal!</p>",
+  "created_at": "2015-09-24 22:45:49.443294",
+  "updated_at": "2015-09-24 22:52:06.069429"
+ },
+ {
+  "id": "4",
+  "quote": "<p>Your director is probably a maniac:<br />He calls you into his office<br />and then tells you to &ldquo;lie down.&rdquo;</p>",
+  "created_at": "2015-09-24 22:52:38.463994",
+  "updated_at": "2015-09-24 22:52:38.463994"
+ },
+ {
+  "id": "5",
+  "quote": "<p>There&rsquo;ll be a day when you&rsquo;ll forget what a &ldquo;screw&rdquo; is, <br />And I wouldn&rsquo;t want to be you on that day.</p>",
+  "created_at": "2015-09-24 22:53:01.913773",
+  "updated_at": "2015-09-24 22:53:01.913773"
+ },
+ {
+  "id": "6",
+  "quote": "<p>I don&rsquo;t remember your name...<br />or your patronymic.</p>",
+  "created_at": "2015-09-24 22:53:17.676166",
+  "updated_at": "2015-09-24 22:53:17.676166"
+ },
+ {
+  "id": "7",
+  "quote": "<p>Heal me with a tender taste<br />Of your nubile Earth,<br />I see no reason to proceed with caution.</p>",
+  "created_at": "2015-09-24 22:53:35.606743",
+  "updated_at": "2015-09-24 22:53:35.606743"
+ },
+ {
+  "id": "8",
+  "quote": "<p>Same old lyrics in a brand new font,<br />A falling-elevator music.</p>",
+  "created_at": "2015-09-24 22:53:53.112448",
+  "updated_at": "2015-09-24 22:53:53.112448"
+ },
+ {
+  "id": "9",
+  "quote": "<p>The Yellow Submarine has mummies at the helm.</p>",
+  "created_at": "2015-09-24 22:54:07.791448",
+  "updated_at": "2015-09-24 22:54:07.791448"
+ },
+ {
+  "id": "10",
+  "quote": "<p>Marina is fucking exhausted.</p>",
+  "created_at": "2015-09-24 22:54:19.380691",
+  "updated_at": "2015-09-24 22:54:19.380691"
+ },
+ {
+  "id": "11",
+  "quote": "<p>It's possible to live with hallucinogenic squid<br />And it's possible to have a special relationship with a sheep</p>",
+  "created_at": "2015-09-24 22:54:32.700418",
+  "updated_at": "2015-09-24 22:54:32.700418"
+ },
+ {
+  "id": "12",
+  "quote": "<p><strong>W</strong>hat <strong>W</strong>ould <strong>J</strong>oanna <strong>D</strong>o?</p>",
+  "created_at": "2015-09-24 22:55:18.389951",
+  "updated_at": "2015-09-24 22:55:18.389951"
+ },
+ {
+  "id": "13",
+  "quote": "<p>Olle made me feel I could do it.</p>",
+  "created_at": "2015-09-24 22:55:35.024296",
+  "updated_at": "2015-09-24 22:55:35.024296"
+ },
+ {
+  "id": "14",
+  "quote": "<p>There's no one like Buddha or Mohammed or Jesus Christ in popular music.&nbsp;For better or worse. Aquarium exists for the sole purpose of bridging the gap. Not that we're so great. We're bad. We are not ideal. We're total fuck-ups, but our heart is in the right place.</p>",
+  "created_at": "2015-09-24 22:56:01.48135",
+  "updated_at": "2015-09-24 22:56:01.48135"
+ },
+ {
+  "id": "15",
+  "quote": "<p>I am always amazed at how many Russians there are.</p>",
+  "created_at": "2015-09-24 22:56:13.525628",
+  "updated_at": "2015-09-24 22:56:13.525628"
+ },
+ {
+  "id": "16",
+  "quote": "<p>It's the archetypal Russian view: a church seen through a bottle of vodka.</p>",
+  "created_at": "2015-09-24 22:56:36.931345",
+  "updated_at": "2015-09-24 22:56:36.931345"
+ },
+ {
+  "id": "17",
+  "quote": "<p>In the heart there's a little light,<br />a lamp of 30 watts...</p>",
+  "created_at": "2015-09-24 22:56:50.983883",
+  "updated_at": "2015-09-24 22:56:50.983883"
+ },
+ {
+  "id": "18",
+  "quote": "<p>Now lotuses fills the kolkhoz pond, and pilgrims come to pray.</p>",
+  "created_at": "2015-09-24 22:57:07.930717",
+  "updated_at": "2015-09-24 22:57:07.930717"
+ },
+ {
+  "id": "19",
+  "quote": "<p>We'll meet again, we'll say \"Hello\"<br />And there's something wrong with that...</p>",
+  "created_at": "2015-09-25 13:44:41.587338",
+  "updated_at": "2015-09-25 13:44:41.587338"
+ },
+ {
+  "id": "20",
+  "quote": "<p>Hey, look, a cross. Anyone know who's hanging?</p>",
+  "created_at": "2015-09-25 13:44:57.05549",
+  "updated_at": "2015-09-25 13:44:57.05549"
+ },
+ {
+  "id": "21",
+  "quote": "<p>Nothing makes sense anymore. Love's led me down a shadowy path.<br />And the higher you scale the Astral Plane, the more nonsense you're gonna get.</p>",
+  "created_at": "2015-09-25 13:45:14.823115",
+  "updated_at": "2015-09-25 13:45:14.823115"
+ },
+ {
+  "id": "22",
+  "quote": "<p>Some hearts were meant for singing, others for pain and defeat<br />He tried to click on \"Save\" but she chose to click on \"Delete\"</p>",
+  "created_at": "2015-09-25 13:45:36.208865",
+  "updated_at": "2015-09-25 13:45:36.208865"
+ },
+ {
+  "id": "23",
+  "quote": "<p>A ghetto Buddha<br />A streetcar drunk<br />Rabid heavens<br />Strict boss<br />Get thee away from me<br />Brother Nicotine</p>",
+  "created_at": "2015-09-25 13:46:00.799276",
+  "updated_at": "2015-09-25 13:46:00.799276"
+ },
+ {
+  "id": "24",
+  "quote": "<p>Every hand holds a cup that scooped a poisonous lake<br />This beverage keeps the poets awake<br />Dying of sleep deprivation</p>",
+  "created_at": "2015-09-25 13:46:32.735252",
+  "updated_at": "2015-09-25 13:46:32.735252"
+ },
+ {
+  "id": "25",
+  "quote": "<p>Why did you break my double Zappa?</p>",
+  "created_at": "2015-09-25 13:46:47.856347",
+  "updated_at": "2015-09-25 13:46:57.586926"
+ },
+ {
+  "id": "26",
+  "quote": "<p>How will I live without cocaine?<br />Eight girls and just one me.</p>",
+  "created_at": "2015-09-25 13:47:14.034267",
+  "updated_at": "2015-09-25 13:47:14.034267"
+ },
+ {
+  "id": "27",
+  "quote": "<p>Van Gogh's dead<br />but I'm not yet.</p>",
+  "created_at": "2015-09-25 13:47:42.023876",
+  "updated_at": "2015-09-25 13:47:42.023876"
+ },
+ {
+  "id": "28",
+  "quote": "<p>If we don&rsquo;t drop dead this second,<br />Then we&rsquo;ll drink and be healthy</p>",
+  "created_at": "2015-09-25 13:47:57.413528",
+  "updated_at": "2015-09-25 13:47:57.413528"
+ },
+ {
+  "id": "29",
+  "quote": "<p>Give cigarettes to everyone you see.</p>",
+  "created_at": "2015-09-25 13:48:09.243274",
+  "updated_at": "2015-09-25 13:48:09.243274"
+ },
+ {
+  "id": "30",
+  "quote": "<p>In an infrared sight<br />We look like a Heavenly SWAT team</p>",
+  "created_at": "2015-09-25 13:48:20.883388",
+  "updated_at": "2015-09-25 13:48:20.883388"
+ },
+ {
+  "id": "31",
+  "quote": "<p>To you five wondrous maidens<br />Who asked with sincerity and faith<br />Is given this important Bardo teaching.</p>",
+  "created_at": "2015-09-25 13:48:37.060925",
+  "updated_at": "2015-09-25 13:48:37.060925"
+ },
+ {
+  "id": "32",
+  "quote": "<p>Here, like always, it's Sunday<br />And candles, a&nbsp;holiday<br />And summer, and laughter<br />and that which is not allowed.</p>",
+  "created_at": "2015-09-25 13:49:12.886538",
+  "updated_at": "2015-09-25 13:49:12.886538"
+ },
+ {
+  "id": "33",
+  "quote": "<p>Watch as we dive to the bottom.<br />Teach us to breath underwater.</p>",
+  "created_at": "2015-09-25 13:49:32.437632",
+  "updated_at": "2015-09-25 13:49:32.437632"
+ },
+ {
+  "id": "34",
+  "quote": "<p>It's easy to walk through snow barefoot if your soul is pure.</p>",
+  "created_at": "2015-09-25 13:49:48.447407",
+  "updated_at": "2015-09-25 13:49:48.447407"
+ },
+ {
+  "id": "35",
+  "quote": "<p>Basically, all Aquarium songs are about grass... no, actually they're symbols.<br />Of the people.</p>",
+  "created_at": "2015-09-25 13:50:17.619939",
+  "updated_at": "2015-09-25 13:50:17.619939"
+ },
+ {
+  "id": "36",
+  "quote": "<p>Me no need another books except you<br />Me no need<br />Me no need</p>",
+  "created_at": "2015-09-25 13:50:41.50554",
+  "updated_at": "2015-09-25 13:50:41.50554"
+ },
+ {
+  "id": "37",
+  "quote": "<p>You know what to do when you see a beautiful woman with a cold, don't you?</p>\r\n<p>Warm her up.</p>",
+  "created_at": "2015-09-25 13:51:01.226288",
+  "updated_at": "2015-09-25 13:51:01.226288"
+ },
+ {
+  "id": "39",
+  "quote": "<p>And strange birds circle above us<br />For which there is no name.</p>",
+  "created_at": "2015-09-25 13:51:18.934568",
+  "updated_at": "2015-09-25 13:51:18.934568"
+ },
+ {
+  "id": "40",
+  "quote": "<p>Songs without a purpose, songs without shame,<br />Sung to soothe your woe.</p>",
+  "created_at": "2015-09-26 01:22:54.575697",
+  "updated_at": "2015-09-26 01:22:54.575697"
+ },
+ {
+  "id": "41",
+  "quote": "<p>There are people with Bruce Lee between their legs.</p>",
+  "created_at": "2015-09-26 01:23:09.487345",
+  "updated_at": "2015-09-26 01:23:09.487345"
+ },
+ {
+  "id": "42",
+  "quote": "<p>They will eat his body,<br />They will drink his blood until the day;<br />And till morning he is sinless-pure,<br />Not tethered to fucking anything.</p>",
+  "created_at": "2015-09-26 01:23:27.785407",
+  "updated_at": "2015-09-26 01:23:27.785407"
+ },
+ {
+  "id": "43",
+  "quote": "<p>My love buys sugar and tea and we open our home.</p>",
+  "created_at": "2015-09-26 01:23:46.867079",
+  "updated_at": "2015-09-26 01:23:46.867079"
+ },
+ {
+  "id": "44",
+  "quote": "<p>Marina is sick of it all.<br />She's ready to marry a Finn.</p>",
+  "created_at": "2015-09-26 01:24:02.506017",
+  "updated_at": "2015-09-26 01:24:02.506017"
+ },
+ {
+  "id": "45",
+  "quote": "<p>MM-mauuuuwwwwm maaaauuuuuuwwwmmmm. (Repeat for 45 minutes. Charge yourself $10.)</p>",
+  "created_at": "2015-09-26 01:24:17.135074",
+  "updated_at": "2015-09-26 01:24:17.135074"
+ },
+ {
+  "id": "46",
+  "quote": "<p>Here come the partisans of the full moon. &nbsp;My place is here.</p>",
+  "created_at": "2015-09-26 01:24:28.255558",
+  "updated_at": "2015-09-26 01:24:28.255558"
+ },
+ {
+  "id": "47",
+  "quote": "<p>If you've seen that city, your fate is unnecessary.</p>",
+  "created_at": "2015-09-26 01:24:44.566245",
+  "updated_at": "2015-09-26 01:24:44.566245"
+ },
+ {
+  "id": "48",
+  "quote": "<p>That's the way of Master Bo.</p>",
+  "created_at": "2015-09-26 01:24:57.33101",
+  "updated_at": "2015-09-26 01:24:57.33101"
+ },
+ {
+  "id": "49",
+  "quote": "<p>Give champagne to homeless dogs.</p>",
+  "created_at": "2015-09-26 01:25:06.935179",
+  "updated_at": "2015-09-26 01:25:06.935179"
+ },
+ {
+  "id": "50",
+  "quote": "<p>Protect your prick.</p>",
+  "created_at": "2015-09-26 01:25:16.695982",
+  "updated_at": "2015-09-26 01:25:16.695982"
+ },
+ {
+  "id": "51",
+  "quote": "<p>It's bigger than me.<br />It's bigger than you.</p>",
+  "created_at": "2015-09-26 01:25:31.956147",
+  "updated_at": "2015-09-26 01:25:31.956147"
+ },
+ {
+  "id": "52",
+  "quote": "<p>I'm the snake.</p>",
+  "created_at": "2015-09-26 01:25:47.629422",
+  "updated_at": "2015-09-26 01:25:47.629422"
+ },
+ {
+  "id": "53",
+  "quote": "<p>Assholes, assholes&mdash;<br />My words aren't too kind<br />Neither are they cruel.</p>",
+  "created_at": "2015-09-26 01:26:07.80651",
+  "updated_at": "2015-09-26 01:26:07.80651"
+ },
+ {
+  "id": "54",
+  "quote": "<p>Words, they're death.</p>",
+  "created_at": "2015-09-26 01:26:20.387034",
+  "updated_at": "2015-09-26 01:26:20.387034"
+ },
+ {
+  "id": "55",
+  "quote": "<p>Do what you like, but be silent&mdash;<br />Words, they're death.</p>",
+  "created_at": "2015-09-26 01:26:59.163802",
+  "updated_at": "2015-09-26 01:26:59.163802"
+ },
+ {
+  "id": "56",
+  "quote": "<p>Maybe it's a picture<br />an illusion and a picture.<br />But maybe it's the truth<br />sooner than everything, the truth.</p>",
+  "created_at": "2015-09-26 01:27:26.835714",
+  "updated_at": "2015-09-26 01:27:26.835714"
+ },
+ {
+  "id": "57",
+  "quote": "<p>I never kissed you even once, my disgusting legless friend.</p>",
+  "created_at": "2015-09-26 01:27:40.947977",
+  "updated_at": "2015-09-26 01:27:40.947977"
+ },
+ {
+  "id": "58",
+  "quote": "<p>Come to me, my ant.</p>",
+  "created_at": "2015-09-26 01:27:55.018523",
+  "updated_at": "2015-09-26 01:27:55.018523"
+ },
+ {
+  "id": "59",
+  "quote": "<p>I remember it was the sky, I don't remember where.</p>",
+  "created_at": "2015-09-26 01:28:08.815498",
+  "updated_at": "2015-09-26 01:28:08.815498"
+ },
+ {
+  "id": "60",
+  "quote": "<p>He suffers, languishes&mdash;life doesn't work out.</p>",
+  "created_at": "2015-09-26 01:28:21.318761",
+  "updated_at": "2015-09-26 01:28:21.318761"
+ },
+ {
+  "id": "61",
+  "quote": "<p>On what do you meditate, girlfriend of the bright day?</p>",
+  "created_at": "2015-09-26 01:28:32.414128",
+  "updated_at": "2015-09-26 01:28:32.414128"
+ },
+ {
+  "id": "62",
+  "quote": "<p>Save us, Angel of the Nationwide Hangover.</p>",
+  "created_at": "2015-09-26 01:28:45.19926",
+  "updated_at": "2015-09-26 01:28:45.19926"
+ },
+ {
+  "id": "63",
+  "quote": "<p>The harmony of the earth knows no bounds.</p>",
+  "created_at": "2015-09-26 01:28:56.392208",
+  "updated_at": "2015-09-26 01:28:56.392208"
+ },
+ {
+  "id": "64",
+  "quote": "<p>Where is <em>your</em>&nbsp;head?&nbsp;</p>",
+  "created_at": "2015-09-26 01:29:18.035186",
+  "updated_at": "2015-09-26 01:29:18.035186"
+ },
+ {
+  "id": "65",
+  "quote": "<p>I'm wasting my time; I'm wasting my last day.</p>",
+  "created_at": "2015-09-26 01:29:30.572508",
+  "updated_at": "2015-09-26 01:29:30.572508"
+ },
+ {
+  "id": "66",
+  "quote": "<p>I'd like to see you.</p>",
+  "created_at": "2015-09-26 01:29:48.491564",
+  "updated_at": "2015-09-26 01:29:48.491564"
+ },
+ {
+  "id": "67",
+  "quote": "<p>If you could hear me it would be easier to sing.</p>",
+  "created_at": "2015-09-26 01:29:58.466762",
+  "updated_at": "2015-09-26 01:29:58.466762"
+ },
+ {
+  "id": "68",
+  "quote": "<p>Did you see the flying saucer over your house?</p>",
+  "created_at": "2015-09-26 01:30:09.248387",
+  "updated_at": "2015-09-26 01:30:09.248387"
+ },
+ {
+  "id": "69",
+  "quote": "<p>Drown yourself in sour cream.</p>",
+  "created_at": "2015-09-26 01:30:20.267767",
+  "updated_at": "2015-09-26 01:30:20.267767"
+ },
+ {
+  "id": "70",
+  "quote": "<p>Nothing happens by chance in this world.</p>",
+  "created_at": "2015-09-26 01:30:31.524926",
+  "updated_at": "2015-09-26 01:30:31.524926"
+ },
+ {
+  "id": "71",
+  "quote": "<p>The century is gonna end soon. How short a century is.</p>",
+  "created_at": "2015-09-26 01:30:42.284234",
+  "updated_at": "2015-09-26 01:30:42.284234"
+ },
+ {
+  "id": "72",
+  "quote": "<p>I'm 25 and I still don't know what I want.</p>",
+  "created_at": "2015-09-26 01:30:51.527453",
+  "updated_at": "2015-09-26 01:30:51.527453"
+ },
+ {
+  "id": "73",
+  "quote": "<p>Friends! Let's live!</p>",
+  "created_at": "2015-09-26 01:31:07.103247",
+  "updated_at": "2015-09-26 01:31:07.103247"
+ },
+ {
+  "id": "74",
+  "quote": "<p>Friends! Let's all die!</p>",
+  "created_at": "2015-09-26 01:31:16.901049",
+  "updated_at": "2015-09-26 01:31:16.901049"
+ },
+ {
+  "id": "75",
+  "quote": "<p>Give me my piece of life before I get the hell out of here.</p>",
+  "created_at": "2015-09-26 01:31:28.461168",
+  "updated_at": "2015-09-26 01:31:28.461168"
+ },
+ {
+  "id": "76",
+  "quote": "<p>She read all the necessary things, that's for certain.</p>",
+  "created_at": "2015-09-26 01:31:39.480702",
+  "updated_at": "2015-09-26 01:31:39.480702"
+ },
+ {
+  "id": "77",
+  "quote": "<p>You can do something else if you want. If you want.</p>",
+  "created_at": "2015-09-26 01:31:54.477171",
+  "updated_at": "2015-09-26 01:31:54.477171"
+ },
+ {
+  "id": "78",
+  "quote": "<p>It's very important not to play dominoes.</p>",
+  "created_at": "2015-09-26 01:32:18.027915",
+  "updated_at": "2015-09-26 01:32:18.027915"
+ },
+ {
+  "id": "79",
+  "quote": "<p>Come with me and we'll think together about the fastest fish.</p>",
+  "created_at": "2015-09-26 01:32:28.851098",
+  "updated_at": "2015-09-26 01:32:28.851098"
+ },
+ {
+  "id": "80",
+  "quote": "<p>Take some ash in the palm of your hand; take some ice.</p>",
+  "created_at": "2015-09-26 01:32:38.184034",
+  "updated_at": "2015-09-26 01:32:38.184034"
+ },
+ {
+  "id": "81",
+  "quote": "<p>It's day, it's day. It's the same as night, but hotter.</p>",
+  "created_at": "2015-09-26 01:32:49.191523",
+  "updated_at": "2015-09-26 01:32:49.191523"
+ },
+ {
+  "id": "82",
+  "quote": "<p>Think slowly about what those who do like those who are in love do.</p>",
+  "created_at": "2015-09-26 01:33:03.571172",
+  "updated_at": "2015-09-26 01:33:03.571172"
+ },
+ {
+  "id": "83",
+  "quote": "<p>Chookie chookie. &nbsp;Banana pookhie.</p>",
+  "created_at": "2015-09-26 01:33:12.925728",
+  "updated_at": "2015-09-26 01:33:12.925728"
+ },
+ {
+  "id": "84",
+  "quote": "<p>You're a tree.<br />Your place is in the garden.</p>",
+  "created_at": "2015-09-26 01:33:25.346675",
+  "updated_at": "2015-09-26 01:33:25.346675"
+ },
+ {
+  "id": "85",
+  "quote": "<p>Llar-a-hlar.</p>",
+  "created_at": "2015-09-26 01:33:36.491951",
+  "updated_at": "2015-09-26 01:33:36.491951"
+ },
+ {
+  "id": "86",
+  "quote": "<p>Today's the same day as yesterday.</p>",
+  "created_at": "2015-09-26 01:33:46.895825",
+  "updated_at": "2015-09-26 01:33:46.895825"
+ },
+ {
+  "id": "87",
+  "quote": "<p>We'll all be better off when you go away.</p>",
+  "created_at": "2015-09-26 01:33:55.903366",
+  "updated_at": "2015-09-26 01:33:55.903366"
+ },
+ {
+  "id": "88",
+  "quote": "<p>It's not about money, the quantity of women, old folklore, or New Wave.</p>",
+  "created_at": "2015-09-26 01:34:15.703215",
+  "updated_at": "2015-09-26 01:34:15.703215"
+ },
+ {
+  "id": "89",
+  "quote": "<p>It's thirty below, if the announcer isn't lying.</p>",
+  "created_at": "2015-09-26 01:34:26.887016",
+  "updated_at": "2015-09-26 01:34:26.887016"
+ },
+ {
+  "id": "90",
+  "quote": "<p>Hello, my name is death.</p>",
+  "created_at": "2015-09-26 01:34:36.656577",
+  "updated_at": "2015-09-26 01:34:36.656577"
+ },
+ {
+  "id": "91",
+  "quote": "<p>We'll meet again and say \"hi.\"</p>",
+  "created_at": "2015-09-26 01:34:46.945818",
+  "updated_at": "2015-09-26 01:34:46.945818"
+ },
+ {
+  "id": "92",
+  "quote": "<p>Every woman must have a snake.</p>",
+  "created_at": "2015-09-26 01:34:55.681644",
+  "updated_at": "2015-09-26 01:34:55.681644"
+ },
+ {
+  "id": "93",
+  "quote": "<p>You're smiling. You probably want a drink.</p>",
+  "created_at": "2015-09-26 01:35:08.837911",
+  "updated_at": "2015-09-26 01:35:08.837911"
+ },
+ {
+  "id": "94",
+  "quote": "<p>Don't saw me with a saw.</p>",
+  "created_at": "2015-09-26 01:35:17.795039",
+  "updated_at": "2015-09-26 01:35:17.795039"
+ },
+ {
+  "id": "95",
+  "quote": "<p>Double my ration of alcohol and leave me alone.</p>",
+  "created_at": "2015-09-26 01:35:26.584765",
+  "updated_at": "2015-09-26 01:35:26.584765"
+ },
+ {
+  "id": "96",
+  "quote": "<p>And the only thing that saved me was the fact that at that very moment I was a bit drunk.</p>",
+  "created_at": "2015-09-26 01:35:37.202922",
+  "updated_at": "2015-09-26 01:35:37.202922"
+ },
+ {
+  "id": "97",
+  "quote": "<p>And when you get down to it, screw it! Let things flow as they flow. But I'll be a little buzzed.</p>",
+  "created_at": "2015-09-26 01:35:47.047652",
+  "updated_at": "2015-09-26 01:35:47.047652"
+ },
+ {
+  "id": "98",
+  "quote": "<p>I witnessed the unicorn hunt.</p>",
+  "created_at": "2015-09-26 01:35:56.588842",
+  "updated_at": "2015-09-26 01:35:56.588842"
+ },
+ {
+  "id": "99",
+  "quote": "<p>I'm a worker bee on white snow.</p>",
+  "created_at": "2015-09-26 01:36:05.731301",
+  "updated_at": "2015-09-26 01:36:05.731301"
+ },
+ {
+  "id": "100",
+  "quote": "<p>Between Bleeker and McDougal there are many small cafes.</p>",
+  "created_at": "2015-09-26 01:36:14.682621",
+  "updated_at": "2015-09-26 01:36:54.606345"
+ },
+ {
+  "id": "101",
+  "quote": "<p>Ship of fools&mdash;what do you have in store for me?</p>",
+  "created_at": "2015-09-26 01:37:17.579426",
+  "updated_at": "2015-09-26 01:37:17.579426"
+ },
+ {
+  "id": "102",
+  "quote": "<p>Generals drink and eat our death.</p>",
+  "created_at": "2015-09-26 01:37:28.661951",
+  "updated_at": "2015-09-26 01:37:28.661951"
+ },
+ {
+  "id": "104",
+  "quote": "<p>There are people who have 104 heads.</p>",
+  "created_at": "2015-09-26 01:37:46.462814",
+  "updated_at": "2015-09-26 01:37:46.462814"
+ },
+ {
+  "id": "105",
+  "quote": "<p>Electricity looks me in the face and begs my voice.</p>",
+  "created_at": "2015-09-26 01:37:55.911125",
+  "updated_at": "2015-09-26 01:37:55.911125"
+ },
+ {
+  "id": "106",
+  "quote": "<p>A long memory is worse than syphilis.</p>",
+  "created_at": "2015-09-26 01:38:10.176908",
+  "updated_at": "2015-09-26 01:38:10.176908"
+ },
+ {
+  "id": "107",
+  "quote": "<p>My friend the doctor doesn't know what's up with me.</p>",
+  "created_at": "2015-09-26 01:38:18.982469",
+  "updated_at": "2015-09-26 01:38:18.982469"
+ },
+ {
+  "id": "108",
+  "quote": "<p>Take me where the jazz is starting.</p>",
+  "created_at": "2015-09-26 01:38:28.019119",
+  "updated_at": "2015-09-26 01:38:28.019119"
+ },
+ {
+  "id": "109",
+  "quote": "<p>Let me quench my thirst with railroad water.</p>",
+  "created_at": "2015-09-26 01:38:38.641642",
+  "updated_at": "2015-09-26 01:38:38.641642"
+ },
+ {
+  "id": "110",
+  "quote": "<p>I'm a cool guy. I'm the coolest guy.</p>",
+  "created_at": "2015-09-26 01:38:47.369288",
+  "updated_at": "2015-09-26 01:38:47.369288"
+ },
+ {
+  "id": "111",
+  "quote": "<p>She said, \"Take my door keys with you.\"</p>",
+  "created_at": "2015-09-26 01:39:01.961813",
+  "updated_at": "2015-09-26 01:39:01.961813"
+ },
+ {
+  "id": "112",
+  "quote": "<p>Hop, swallow, hop! Axe in hand!</p>",
+  "created_at": "2015-09-26 01:39:11.071343",
+  "updated_at": "2015-09-26 01:39:11.071343"
+ },
+ {
+  "id": "113",
+  "quote": "<p>When Ivan-Chai is in bloom I don't need any books besides you.</p>",
+  "created_at": "2015-09-26 01:39:22.15944",
+  "updated_at": "2015-09-26 01:39:22.15944"
+ },
+ {
+  "id": "114",
+  "quote": "<p>This is a postcard saying I'm alright in this beautiful day.</p>",
+  "created_at": "2015-09-26 01:39:32.000686",
+  "updated_at": "2015-09-26 01:39:32.000686"
+ },
+ {
+  "id": "115",
+  "quote": "<p>They're them. You're you. I'm me.</p>",
+  "created_at": "2015-09-26 01:39:43.341696",
+  "updated_at": "2015-09-26 01:39:43.341696"
+ },
+ {
+  "id": "116",
+  "quote": "<p>There, it won't suck to be a hero.</p>",
+  "created_at": "2015-09-29 17:39:34.626509",
+  "updated_at": "2015-09-29 17:39:34.626509"
+ }
+]

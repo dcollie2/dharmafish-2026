@@ -1,0 +1,50 @@
+[
+ {
+  "id": "1",
+  "label": "Initiate",
+  "description": "<p>The first tier of the Ziggurat of Babylon. There are many paths before you as you begin your journey: seas of tranquility, rivers of meaning, mountains of promise. Initiate albums are characterized by their accessibility and sheer, incontestable genius: they are the ones that first showed the Bodhisattvas the error of their worldly Western ways and led them into the idyllic contemplative life they now enjoy. Open your mouth wide and say &ldquo;Aum.&rdquo;</p>",
+  "created_at": "2015-09-22 13:15:21.025595",
+  "updated_at": "2015-09-22 13:15:21.025595",
+  "slug": "initiate"
+ },
+ {
+  "id": "2",
+  "label": "Novice",
+  "description": "<p>The second tier of the Ziggurat of Babylon. You have seen the light and are privy to the first mysteries; still, many centuries worth of exquisite koans await your measured contemplation. Novice albums are characterized by their intensity and sublimity: these are the albums that may not impress you with their Inner Harmony at very first listen, but will soon come to seem as inevitable and necessary as the Wheel of Life itself. Follow your bliss.</p>",
+  "created_at": "2015-09-22 13:15:50.622794",
+  "updated_at": "2015-09-22 13:15:50.622794",
+  "slug": "novice"
+ },
+ {
+  "id": "3",
+  "label": "Pilgrim",
+  "description": "<p>The third tier of the Ziggurat of Babylon. You have absorbed the earliest foundational mysteries: now it&rsquo;s time to cast off the rest of your material wealth, don sackcloth, and visit the Holy Land. Pilgrim albums are characterized by their waywardness: they can beautiful as Himalayan vistas or stinging as a scourge of nettles. Though among them are scintillating, multi-faceted gems, they seldom make good first purchases, and the uninitiated may soon lose their way in the Vales of Error.</p>",
+  "created_at": "2015-09-22 13:16:09.590224",
+  "updated_at": "2015-09-22 13:16:09.590224",
+  "slug": "pilgrim"
+ },
+ {
+  "id": "4",
+  "label": "Lama",
+  "description": "<p>The fourth tier of the Ziggurat of Babylon. You have achieved great learning and inner peace: you spend your days abstractedly humming &ldquo;10 Arrows,&rdquo; watching heaven come closer every day. Lama albums are characterized by their abstruseness. Verily, there are profundities aplenty here, but they constitute mysteries only the deeply devoted need to know, unessential for the average layman. Buying a Lama album without first owning all the Initiate and Novice albums is like trying to read the Bhagavad-Gita without first learning Sanskrit. We don&rsquo;t recommend it.</p>",
+  "created_at": "2015-09-22 13:16:29.122719",
+  "updated_at": "2015-09-22 13:16:29.122719",
+  "slug": "lama"
+ },
+ {
+  "id": "5",
+  "label": "Bodhisattva",
+  "description": "<p>The fifth tier of the Ziggurat of Babylon. You&rsquo;ve reached the dizzy top of the ziggurat: the view is strange, terrifying and exhilarating. Bodhisattva albums are characterized by their extremity: like the deepest truths, they are beautiful or excruciating, or, most often, beautiful and excruciating at once. Only those who have devoted their lives&mdash;or at least an astonishing amount of their spare time&mdash;to the unfettered pursuit of any and all things Grebenschikovian need to go here. The Bodhisattvas are enlightened enough to love many of the albums in this category, but it is an enlightenment often mistaken for madness in the unhappy secular world far below.</p>",
+  "created_at": "2015-09-22 13:16:51.786459",
+  "updated_at": "2015-09-22 13:16:51.786459",
+  "slug": "bodhisattva"
+ },
+ {
+  "id": "6",
+  "label": "Do not buy this",
+  "description": "<p>The dingy, damp auxiliary sub-basement of the Ziggurat of Babylon. These albums are characterized by the remoteness of their connection to the established canon. Abandon Hope All Ye Who Enter Here. Guaranteed to terrify the most composed and devoted soul.</p>",
+  "created_at": "2015-09-22 13:17:13.99148",
+  "updated_at": "2015-09-22 13:17:13.99148",
+  "slug": "do-not-buy-this"
+ }
+]

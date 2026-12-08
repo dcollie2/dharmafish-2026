@@ -1,0 +1,222 @@
+[
+ {
+  "path": "img/legacy/58.gif",
+  "match": [
+   "../../../img/58.gif",
+   "img/58.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/58.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/alt49.gif",
+  "match": [
+   "../../../img/alt49.gif",
+   "img/alt49.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/alt49.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/alt51.gif",
+  "match": [
+   "../../../img/alt51.gif",
+   "img/alt51.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/alt51.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/altalt49.jpg",
+  "match": [
+   "../../../img/altalt49.jpg",
+   "img/altalt49.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/altalt49.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/altalt51.jpg",
+  "match": [
+   "../../../img/altalt51.jpg",
+   "img/altalt51.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/altalt51.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/ichth_old.gif",
+  "match": [
+   "../../../img/ichth_old.gif",
+   "img/ichth_old.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/ichth_old.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/new_ichth_2.gif",
+  "match": [
+   "../../../img/new_ichth_2.gif",
+   "img/new_ichth_2.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/new_ichth_2.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/srokiboris.jpg",
+  "match": [
+   "../../../img/srokiboris.jpg",
+   "img/srokiboris.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/srokiboris.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/toke2.jpg",
+  "match": [
+   "../../../img/toke2.jpg",
+   "img/toke2.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/toke2.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/Ticket.jpg",
+  "match": [
+   "http://web.archive.org/web/20010731115450/http://www.dharmafish.org/img/Ticket.jpg",
+   "img/Ticket.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/Ticket.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/buddha.gif",
+  "match": [
+   "http://web.archive.org/web/20010731115450/http://www.dharmafish.org/img/buddha.gif",
+   "img/buddha.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/buddha.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/listen.gif",
+  "match": [
+   "http://web.archive.org/web/20010731115450/http://www.dharmafish.org/img/listen.gif",
+   "img/listen.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/listen.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/zigg.gif",
+  "match": [
+   "http://web.archive.org/web/20010731115450/http://www.dharmafish.org/img/zigg.gif",
+   "img/zigg.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/zigg.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/acoustic.gif",
+  "match": [
+   "http://www.dharmafish.org/img/acoustic.gif",
+   "img/acoustic.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/acoustic.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/bardoii.jpg",
+  "match": [
+   "http://www.dharmafish.org/img/bardoii.jpg",
+   "img/bardoii.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/bardoii.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/candle.gif",
+  "match": [
+   "http://www.dharmafish.org/img/candle.gif",
+   "img/candle.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/candle.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/dvakapitanadva_anim.gif",
+  "match": [
+   "http://www.dharmafish.org/img/dvakapitanadva_anim.gif",
+   "img/dvakapitanadva_anim.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/dvakapitanadva_anim.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/innokenty-looks-at-stars.jpg",
+  "match": [
+   "http://www.dharmafish.org/img/innokenty-looks-at-stars.jpg",
+   "img/innokenty-looks-at-stars.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/innokenty-looks-at-stars.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/kuntskamera.jpg",
+  "match": [
+   "http://www.dharmafish.org/img/kuntskamera.jpg",
+   "img/kuntskamera.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/kuntskamera.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/kuryokhin_bg.jpg",
+  "match": [
+   "http://www.dharmafish.org/img/kuryokhin_bg.jpg",
+   "img/kuryokhin_bg.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/kuryokhin_bg.jpg"
+  ]
+ },
+ {
+  "path": "img/legacy/midi.gif",
+  "match": [
+   "http://www.dharmafish.org/img/midi.gif",
+   "img/midi.gif"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/midi.gif"
+  ]
+ },
+ {
+  "path": "img/legacy/young-innokenty-boards-tram.jpg",
+  "match": [
+   "http://www.dharmafish.org/img/young-innokenty-boards-tram.jpg",
+   "img/young-innokenty-boards-tram.jpg"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/young-innokenty-boards-tram.jpg"
+  ]
+ }
+]

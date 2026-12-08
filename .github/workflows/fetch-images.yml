@@ -1,0 +1,32 @@
+name: Fetch images from the Wayback Machine
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download archived images
+        run: python3 scripts/fetch_images.py
+      - name: Commit new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/img scripts/missing-images.txt
+          if git diff --cached --quiet; then echo "No new images"; exit 0; fi
+          git commit -m "Add images recovered from the Wayback Machine"
+          git push
+      - name: Redeploy site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

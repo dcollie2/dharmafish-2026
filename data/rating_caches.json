@@ -1,0 +1,429 @@
+[
+ {
+  "cacheable_id": "210",
+  "cacheable_type": "Album",
+  "avg": "1",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "42",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "28",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "17",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "39",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "32",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "216",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "233",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "24",
+  "cacheable_type": "Album",
+  "avg": "4.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "40",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "10",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "212",
+  "cacheable_type": "Album",
+  "avg": "2",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "231",
+  "cacheable_type": "Album",
+  "avg": "2.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "234",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "14",
+  "cacheable_type": "Album",
+  "avg": "4.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "29",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "23",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "30",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "65",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "3",
+  "cacheable_type": "Album",
+  "avg": "4.66666666666667",
+  "qty": "3",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "7",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "18",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "38",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "97",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "6",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "3",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "4",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "11",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "16",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "15",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "20",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "25",
+  "cacheable_type": "Album",
+  "avg": "4.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "26",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "126",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "172",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "47",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "135",
+  "cacheable_type": "Album",
+  "avg": "1",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "107",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "215",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "199",
+  "cacheable_type": "Album",
+  "avg": "1.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "5",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "50",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "180",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "225",
+  "cacheable_type": "Album",
+  "avg": "0",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "8",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "22",
+  "cacheable_type": "Album",
+  "avg": "5",
+  "qty": "3",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "209",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "211",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "27",
+  "cacheable_type": "Album",
+  "avg": "2",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "56",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "59",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "229",
+  "cacheable_type": "Album",
+  "avg": "3",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "12",
+  "cacheable_type": "Album",
+  "avg": "1",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "19",
+  "cacheable_type": "Album",
+  "avg": "1",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "21",
+  "cacheable_type": "Album",
+  "avg": "1",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "31",
+  "cacheable_type": "Album",
+  "avg": "2",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "64",
+  "cacheable_type": "Album",
+  "avg": "4",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "105",
+  "cacheable_type": "Album",
+  "avg": "2",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "205",
+  "cacheable_type": "Album",
+  "avg": "1",
+  "qty": "1",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "33",
+  "cacheable_type": "Album",
+  "avg": "3.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "189",
+  "cacheable_type": "Album",
+  "avg": "3.5",
+  "qty": "2",
+  "dimension": "quality"
+ },
+ {
+  "cacheable_id": "132",
+  "cacheable_type": "Album",
+  "avg": "3.5",
+  "qty": "2",
+  "dimension": "quality"
+ }
+]

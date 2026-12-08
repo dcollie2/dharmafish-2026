@@ -1,0 +1,1583 @@
+[
+ {
+  "dest": "static/img/covers/7",
+  "urls": [
+   "https://web.archive.org/web/20240110203906id_/http://s3.amazonaws.com/dharmafish.org/albums/7/medium.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/7/large.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/7/medium.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/7/original.jpg?1260891780"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/7/"
+ },
+ {
+  "dest": "static/img/covers/2",
+  "urls": [
+   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/2/medium.jpg?1262941620",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/2/large.jpg?1262941620",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/2/medium.jpg?1262941620",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/2/original.jpg?1262941620"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/2/"
+ },
+ {
+  "dest": "static/img/covers/4",
+  "urls": [
+   "https://web.archive.org/web/20240110203904id_/http://s3.amazonaws.com/dharmafish.org/albums/4/medium.jpg?1260891720",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/4/large.jpg?1260891720",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/4/medium.jpg?1260891720",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/4/original.jpg?1260891720"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/4/"
+ },
+ {
+  "dest": "static/img/covers/3",
+  "urls": [
+   "https://web.archive.org/web/20161006064623id_/http://s3.amazonaws.com/dharmafish.org/albums/3/medium.jpg?1260891720",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/3/large.jpg?1260891720",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/3/medium.jpg?1260891720",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/3/original.jpg?1260891720"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/3/"
+ },
+ {
+  "dest": "static/img/covers/8",
+  "urls": [
+   "https://web.archive.org/web/20240425063103id_/http://s3.amazonaws.com/dharmafish.org/albums/8/medium.jpg?1261137840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/8/large.jpg?1261137840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/8/medium.jpg?1261137840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/8/original.jpg?1261137840"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/8/"
+ },
+ {
+  "dest": "static/img/covers/9",
+  "urls": [
+   "https://web.archive.org/web/20240425063440id_/http://s3.amazonaws.com/dharmafish.org/albums/9/medium.jpg?1261281840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/9/large.jpg?1261281840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/9/medium.jpg?1261281840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/9/original.jpg?1261281840"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/9/"
+ },
+ {
+  "dest": "static/img/covers/12",
+  "urls": [
+   "https://web.archive.org/web/20120924140622id_/http://s3.amazonaws.com/dharmafish.org/albums/12/medium.jpg?1261339334",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/12/large.jpg?1261339334",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/12/medium.jpg?1261339334",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/12/original.jpg?1261339334"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/12/"
+ },
+ {
+  "dest": "static/img/covers/19",
+  "urls": [
+   "https://web.archive.org/web/20120924140539id_/http://s3.amazonaws.com/dharmafish.org/albums/19/medium.jpg?1261339423",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/19/large.jpg?1261339423",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/19/medium.jpg?1261339423",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/19/original.jpg?1261339423"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/19/"
+ },
+ {
+  "dest": "static/img/covers/21",
+  "urls": [
+   "https://web.archive.org/web/20120924140557id_/http://s3.amazonaws.com/dharmafish.org/albums/21/medium.jpg?1261339468",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/21/large.jpg?1261339468",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/21/medium.jpg?1261339468",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/21/original.jpg?1261339468"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/21/"
+ },
+ {
+  "dest": "static/img/covers/16",
+  "urls": [
+   "https://web.archive.org/web/20240110203906id_/http://s3.amazonaws.com/dharmafish.org/albums/16/medium.jpg?1260892380",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/16/large.jpg?1260892380",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/16/medium.jpg?1260892380",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/16/original.jpg?1260892380"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/16/"
+ },
+ {
+  "dest": "static/img/covers/11",
+  "urls": [
+   "https://web.archive.org/web/20240110203906id_/http://s3.amazonaws.com/dharmafish.org/albums/11/medium.jpg?1260891840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/11/large.jpg?1260891840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/11/medium.jpg?1260891840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/11/original.jpg?1260891840"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/11/"
+ },
+ {
+  "dest": "static/img/covers/18",
+  "urls": [
+   "https://web.archive.org/web/20240110203906id_/http://s3.amazonaws.com/dharmafish.org/albums/18/medium.jpg?1260892440",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/18/large.jpg?1260892440",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/18/medium.jpg?1260892440",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/18/original.jpg?1260892440"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/18/"
+ },
+ {
+  "dest": "static/img/covers/17",
+  "urls": [
+   "https://web.archive.org/web/20240425063522id_/http://s3.amazonaws.com/dharmafish.org/albums/17/medium.jpg?1261137900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/17/large.jpg?1261137900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/17/medium.jpg?1261137900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/17/original.jpg?1261137900"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/17/"
+ },
+ {
+  "dest": "static/img/covers/205",
+  "urls": [
+   "https://web.archive.org/web/20120924140723id_/http://s3.amazonaws.com/dharmafish.org/albums/205/medium.jpg?1261137944",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/205/large.jpg?1261137944",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/205/medium.jpg?1261137944",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/205/original.jpg?1261137944"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/205/"
+ },
+ {
+  "dest": "static/img/covers/20",
+  "urls": [
+   "https://web.archive.org/web/20240425063523id_/http://s3.amazonaws.com/dharmafish.org/albums/20/medium.jpg?1263454200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/20/large.jpg?1263454200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/20/medium.jpg?1263454200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/20/original.jpg?1263454200"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/20/"
+ },
+ {
+  "dest": "static/img/covers/13",
+  "urls": [
+   "https://web.archive.org/web/20231204182659id_/http://s3.amazonaws.com/dharmafish.org/albums/13/medium.jpg?1262944200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/13/large.jpg?1262944200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/13/medium.jpg?1262944200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/13/original.jpg?1262944200"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/13/"
+ },
+ {
+  "dest": "static/img/covers/27",
+  "urls": [
+   "https://web.archive.org/web/20120923151753id_/http://s3.amazonaws.com/dharmafish.org/albums/27/medium.jpg?1261281460",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/27/large.jpg?1261281460",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/27/medium.jpg?1261281460",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/27/original.jpg?1261281460"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/27/"
+ },
+ {
+  "dest": "static/img/covers/23",
+  "urls": [
+   "https://web.archive.org/web/20240425062953id_/http://s3.amazonaws.com/dharmafish.org/albums/23/medium.jpg?1261281360",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/23/large.jpg?1261281360",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/23/medium.jpg?1261281360",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/23/original.jpg?1261281360"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/23/"
+ },
+ {
+  "dest": "static/img/covers/24",
+  "urls": [
+   "https://web.archive.org/web/20240110212543id_/http://s3.amazonaws.com/dharmafish.org/albums/24/medium.jpg?1262941200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/24/large.jpg?1262941200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/24/medium.jpg?1262941200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/24/original.jpg?1262941200"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/24/"
+ },
+ {
+  "dest": "static/img/covers/28",
+  "urls": [
+   "https://web.archive.org/web/20240110212539id_/http://s3.amazonaws.com/dharmafish.org/albums/28/medium.jpg?1260892140",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/28/large.jpg?1260892140",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/28/medium.jpg?1260892140",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/28/original.jpg?1260892140"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/28/"
+ },
+ {
+  "dest": "static/img/covers/37",
+  "urls": [
+   "https://web.archive.org/web/20120927061931id_/http://s3.amazonaws.com/dharmafish.org/albums/37/medium.jpg?1261280894",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/37/large.jpg?1261280894",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/37/medium.jpg?1261280894",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/37/original.jpg?1261280894"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/37/"
+ },
+ {
+  "dest": "static/img/covers/36",
+  "urls": [
+   "https://web.archive.org/web/20240425063018id_/http://s3.amazonaws.com/dharmafish.org/albums/36/medium.jpg?1261325520",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/36/large.jpg?1261325520",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/36/medium.jpg?1261325520",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/36/original.jpg?1261325520"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/36/"
+ },
+ {
+  "dest": "static/img/covers/35",
+  "urls": [
+   "https://web.archive.org/web/20240425063103id_/http://s3.amazonaws.com/dharmafish.org/albums/35/medium.jpg?1261281060",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/35/large.jpg?1261281060",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/35/medium.jpg?1261281060",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/35/original.jpg?1261281060"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/35/"
+ },
+ {
+  "dest": "static/img/covers/38",
+  "urls": [
+   "https://web.archive.org/web/20230820053249id_/http://s3.amazonaws.com/dharmafish.org/albums/38/medium.jpg?1260892260",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/38/large.jpg?1260892260",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/38/medium.jpg?1260892260",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/38/original.jpg?1260892260"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/38/"
+ },
+ {
+  "dest": "static/img/covers/29",
+  "urls": [
+   "https://web.archive.org/web/20230820053249id_/http://s3.amazonaws.com/dharmafish.org/albums/29/medium.jpg?1260891960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/29/large.jpg?1260891960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/29/medium.jpg?1260891960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/29/original.jpg?1260891960"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/29/"
+ },
+ {
+  "dest": "static/img/covers/34",
+  "urls": [
+   "https://web.archive.org/web/20231204182659id_/http://s3.amazonaws.com/dharmafish.org/albums/34/medium.jpg?1262945100",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/34/large.jpg?1262945100",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/34/medium.jpg?1262945100",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/34/original.jpg?1262945100"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/34/"
+ },
+ {
+  "dest": "static/img/covers/33",
+  "urls": [
+   "https://web.archive.org/web/20230627021324id_/http://s3.amazonaws.com/dharmafish.org/albums/33/medium.jpg?1260892200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/33/large.jpg?1260892200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/33/medium.jpg?1260892200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/33/original.jpg?1260892200"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/33/"
+ },
+ {
+  "dest": "static/img/covers/127",
+  "urls": [
+   "https://web.archive.org/web/20120924141107id_/http://s3.amazonaws.com/dharmafish.org/albums/127/medium.jpg?1262944440",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/127/large.jpg?1262944440",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/127/medium.jpg?1262944440",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/127/original.jpg?1262944440"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/127/"
+ },
+ {
+  "dest": "static/img/covers/40",
+  "urls": [
+   "https://web.archive.org/web/20120923151346id_/http://s3.amazonaws.com/dharmafish.org/albums/40/medium.jpg?1262941265",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/40/large.jpg?1262941265",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/40/medium.jpg?1262941265",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/40/original.jpg?1262941265"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/40/"
+ },
+ {
+  "dest": "static/img/covers/41",
+  "urls": [
+   "https://web.archive.org/web/20120925074209id_/http://s3.amazonaws.com/dharmafish.org/albums/41/medium.jpg?1262946706",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/41/large.jpg?1262946706",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/41/medium.jpg?1262946706",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/41/original.jpg?1262946706"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/41/"
+ },
+ {
+  "dest": "static/img/covers/39",
+  "urls": [
+   "https://web.archive.org/web/20230820053250id_/http://s3.amazonaws.com/dharmafish.org/albums/39/medium.jpg?1261281540",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/39/large.jpg?1261281540",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/39/medium.jpg?1261281540",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/39/original.jpg?1261281540"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/39/"
+ },
+ {
+  "dest": "static/img/covers/47",
+  "urls": [
+   "https://web.archive.org/web/20240425063536id_/http://s3.amazonaws.com/dharmafish.org/albums/47/medium.jpg?1261356960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/47/large.jpg?1261356960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/47/medium.jpg?1261356960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/47/original.jpg?1261356960"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/47/"
+ },
+ {
+  "dest": "static/img/covers/208",
+  "urls": [
+   "https://web.archive.org/web/20120926162513id_/http://s3.amazonaws.com/dharmafish.org/albums/208/medium.jpg?1263464677",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/208/large.jpg?1263464677",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/208/medium.jpg?1263464677",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/208/original.jpg?1263464677"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/208/"
+ },
+ {
+  "dest": "static/img/covers/57",
+  "urls": [
+   "https://web.archive.org/web/20120924141121id_/http://s3.amazonaws.com/dharmafish.org/albums/57/medium.jpg?1262944065",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/57/large.jpg?1262944065",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/57/medium.jpg?1262944065",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/57/original.jpg?1262944065"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/57/"
+ },
+ {
+  "dest": "static/img/covers/219",
+  "urls": [
+   "https://web.archive.org/web/20120926012908id_/http://s3.amazonaws.com/dharmafish.org/albums/219/medium.jpg?1263544895",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/219/large.jpg?1263544895",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/219/medium.jpg?1263544895",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/219/original.jpg?1263544895"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/219/"
+ },
+ {
+  "dest": "static/img/covers/49",
+  "urls": [
+   "https://web.archive.org/web/20240425063536id_/http://s3.amazonaws.com/dharmafish.org/albums/49/medium.jpg?1261357020",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/49/large.jpg?1261357020",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/49/medium.jpg?1261357020",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/49/original.jpg?1261357020"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/49/"
+ },
+ {
+  "dest": "static/img/covers/50",
+  "urls": [
+   "https://web.archive.org/web/20240425101445id_/http://s3.amazonaws.com/dharmafish.org/albums/50/medium.jpg?1261357080",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/50/large.jpg?1261357080",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/50/medium.jpg?1261357080",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/50/original.jpg?1261357080"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/50/"
+ },
+ {
+  "dest": "static/img/covers/51",
+  "urls": [
+   "https://web.archive.org/web/20240425063603id_/http://s3.amazonaws.com/dharmafish.org/albums/51/medium.gif?1443099413",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/51/large.gif?1443099413",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/51/medium.gif?1443099413",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/51/original.gif?1443099413"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/51/"
+ },
+ {
+  "dest": "static/img/covers/54",
+  "urls": [
+   "https://web.archive.org/web/20240425063603id_/http://s3.amazonaws.com/dharmafish.org/albums/54/medium.gif?1443099547",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/54/large.gif?1443099547",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/54/medium.gif?1443099547",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/54/original.gif?1443099547"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/54/"
+ },
+ {
+  "dest": "static/img/covers/53",
+  "urls": [
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/53/large.gif?1443099627",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/53/medium.gif?1443099627",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/53/original.gif?1443099627"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/53/"
+ },
+ {
+  "dest": "static/img/covers/230",
+  "urls": [
+   "https://web.archive.org/web/20120927061953id_/http://s3.amazonaws.com/dharmafish.org/albums/230/medium.jpg?1304881651",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/230/large.jpg?1304881652",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/230/medium.jpg?1304881652",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/230/original.jpg?1304881652"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/230/"
+ },
+ {
+  "dest": "static/img/covers/58",
+  "urls": [
+   "https://web.archive.org/web/20120926162425id_/http://s3.amazonaws.com/dharmafish.org/albums/58/medium.jpg?1262862471",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/58/large.jpg?1262862471",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/58/medium.jpg?1262862471",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/58/original.jpg?1262862471"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/58/"
+ },
+ {
+  "dest": "static/img/covers/59",
+  "urls": [
+   "https://web.archive.org/web/20120923151621id_/http://s3.amazonaws.com/dharmafish.org/albums/59/medium.jpg?1262941437",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/59/large.jpg?1262941437",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/59/medium.jpg?1262941437",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/59/original.jpg?1262941437"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/59/"
+ },
+ {
+  "dest": "static/img/covers/66",
+  "urls": [
+   "https://web.archive.org/web/20120926162507id_/http://s3.amazonaws.com/dharmafish.org/albums/66/medium.jpg?1263464474",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/66/large.jpg?1263464474",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/66/medium.jpg?1263464474",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/66/original.jpg?1263464474"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/66/"
+ },
+ {
+  "dest": "static/img/covers/65",
+  "urls": [
+   "https://web.archive.org/web/20240425063018id_/http://s3.amazonaws.com/dharmafish.org/albums/65/medium.jpg?1263545340",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/65/large.jpg?1263545340",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/65/medium.jpg?1263545340",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/65/original.jpg?1263545340"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/65/"
+ },
+ {
+  "dest": "static/img/covers/64",
+  "urls": [
+   "https://web.archive.org/web/20230926083143id_/http://s3.amazonaws.com/dharmafish.org/albums/64/medium.jpg?1260891900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/64/large.jpg?1260891900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/64/medium.jpg?1260891900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/64/original.jpg?1260891900"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/64/"
+ },
+ {
+  "dest": "static/img/covers/76",
+  "urls": [
+   "https://web.archive.org/web/20120926162050id_/http://s3.amazonaws.com/dharmafish.org/albums/76/medium.jpg?1263455729",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/76/large.jpg?1263455729",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/76/medium.jpg?1263455729",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/76/original.jpg?1263455729"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/76/"
+ },
+ {
+  "dest": "static/img/covers/72",
+  "urls": [
+   "https://web.archive.org/web/20120926162020id_/http://s3.amazonaws.com/dharmafish.org/albums/72/medium.jpg?1263456064",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/72/large.jpg?1263456060",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/72/medium.jpg?1263456060",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/72/original.jpg?1263456060"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/72/"
+ },
+ {
+  "dest": "static/img/covers/81",
+  "urls": [
+   "https://web.archive.org/web/20120927062008id_/http://s3.amazonaws.com/dharmafish.org/albums/81/medium.jpg?1261137844",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/81/large.jpg?1261137844",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/81/medium.jpg?1261137844",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/81/original.jpg?1261137844"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/81/"
+ },
+ {
+  "dest": "static/img/covers/83",
+  "urls": [
+   "https://web.archive.org/web/20120926162841id_/http://s3.amazonaws.com/dharmafish.org/albums/83/medium.jpg?1263487631",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/83/large.jpg?1263487631",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/83/medium.jpg?1263487631",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/83/original.jpg?1263487631"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/83/"
+ },
+ {
+  "dest": "static/img/covers/84",
+  "urls": [
+   "https://web.archive.org/web/20231204182659id_/http://s3.amazonaws.com/dharmafish.org/albums/84/medium.jpg?1262945400",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/84/large.jpg?1262945400",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/84/medium.jpg?1262945400",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/84/original.jpg?1262945400"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/84/"
+ },
+ {
+  "dest": "static/img/covers/93",
+  "urls": [
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/93/large.gif?1443099652",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/93/medium.gif?1443099652",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/93/original.gif?1443099652"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/93/"
+ },
+ {
+  "dest": "static/img/covers/232",
+  "urls": [
+   "https://web.archive.org/web/20230926125357id_/http://s3.amazonaws.com/dharmafish.org/albums/232/medium.jpg?1357922327",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/232/large.jpg?1357922327",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/232/medium.jpg?1357922327",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/232/original.jpg?1357922327"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/232/"
+ },
+ {
+  "dest": "static/img/covers/86",
+  "urls": [
+   "https://web.archive.org/web/20240425063603id_/http://s3.amazonaws.com/dharmafish.org/albums/86/medium.gif?1443099557",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/86/large.gif?1443099557",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/86/medium.gif?1443099557",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/86/original.gif?1443099557"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/86/"
+ },
+ {
+  "dest": "static/img/covers/82",
+  "urls": [
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/82/large.gif?1443099665",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/82/medium.gif?1443099665",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/82/original.gif?1443099665"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/82/"
+ },
+ {
+  "dest": "static/img/covers/88",
+  "urls": [
+   "https://web.archive.org/web/20120925074239id_/http://s3.amazonaws.com/dharmafish.org/albums/88/medium.jpg?1261280937",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/88/large.jpg?1261280937",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/88/medium.jpg?1261280937",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/88/original.jpg?1261280937"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/88/"
+ },
+ {
+  "dest": "static/img/covers/89",
+  "urls": [
+   "https://web.archive.org/web/20120926012842id_/http://s3.amazonaws.com/dharmafish.org/albums/89/medium.jpg?1263544699",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/89/large.jpg?1263544699",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/89/medium.jpg?1263544699",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/89/original.jpg?1263544699"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/89/"
+ },
+ {
+  "dest": "static/img/covers/90",
+  "urls": [
+   "https://web.archive.org/web/20120926162820id_/http://s3.amazonaws.com/dharmafish.org/albums/90/medium.jpg?1263487543",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/90/large.jpg?1263487543",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/90/medium.jpg?1263487543",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/90/original.jpg?1263487543"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/90/"
+ },
+ {
+  "dest": "static/img/covers/91",
+  "urls": [
+   "https://web.archive.org/web/20120924141115id_/http://s3.amazonaws.com/dharmafish.org/albums/91/medium.jpg?1262945542",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/91/large.jpg?1262945542",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/91/medium.jpg?1262945542",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/91/original.jpg?1262945542"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/91/"
+ },
+ {
+  "dest": "static/img/covers/87",
+  "urls": [
+   "https://web.archive.org/web/20240425063603id_/http://s3.amazonaws.com/dharmafish.org/albums/87/medium.gif?1443099455",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/87/large.gif?1443099455",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/87/medium.gif?1443099455",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/87/original.gif?1443099455"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/87/"
+ },
+ {
+  "dest": "static/img/covers/94",
+  "urls": [
+   "https://web.archive.org/web/20240425063603id_/http://s3.amazonaws.com/dharmafish.org/albums/94/medium.gif?1443099639",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/94/large.gif?1443099639",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/94/medium.gif?1443099639",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/94/original.gif?1443099639"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/94/"
+ },
+ {
+  "dest": "static/img/covers/95",
+  "urls": [
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/95/large.gif?1443099717",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/95/medium.gif?1443099717",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/95/original.gif?1443099717"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/95/"
+ },
+ {
+  "dest": "static/img/covers/105",
+  "urls": [
+   "https://web.archive.org/web/20120924140700id_/http://s3.amazonaws.com/dharmafish.org/albums/105/medium.jpg?1261350603",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/105/large.jpg?1261350603",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/105/medium.jpg?1261350603",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/105/original.jpg?1261350603"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/105/"
+ },
+ {
+  "dest": "static/img/covers/106",
+  "urls": [
+   "https://web.archive.org/web/20120927061913id_/http://s3.amazonaws.com/dharmafish.org/albums/106/medium.jpg?1261281510",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/106/large.jpg?1261281510",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/106/medium.jpg?1261281510",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/106/original.jpg?1261281510"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/106/"
+ },
+ {
+  "dest": "static/img/covers/97",
+  "urls": [
+   "https://web.archive.org/web/20230926083207id_/http://s3.amazonaws.com/dharmafish.org/albums/97/medium.jpg?1261350420",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/97/large.jpg?1261350420",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/97/medium.jpg?1261350420",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/97/original.jpg?1261350420"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/97/"
+ },
+ {
+  "dest": "static/img/covers/107",
+  "urls": [
+   "https://web.archive.org/web/20230627021323id_/http://s3.amazonaws.com/dharmafish.org/albums/107/medium.jpg?1260892260",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/107/large.jpg?1260892260",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/107/medium.jpg?1260892260",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/107/original.jpg?1260892260"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/107/"
+ },
+ {
+  "dest": "static/img/covers/170",
+  "urls": [
+   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/170/medium.jpg?1261281120",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/170/large.jpg?1261281120",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/170/medium.jpg?1261281120",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/170/original.jpg?1261281120"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/170/"
+ },
+ {
+  "dest": "static/img/covers/125",
+  "urls": [
+   "https://web.archive.org/web/20120925074226id_/http://s3.amazonaws.com/dharmafish.org/albums/125/medium.jpg?1262944810",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/125/large.jpg?1262944810",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/125/medium.jpg?1262944810",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/125/original.jpg?1262944810"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/125/"
+ },
+ {
+  "dest": "static/img/covers/168",
+  "urls": [
+   "https://web.archive.org/web/20120926161955id_/http://s3.amazonaws.com/dharmafish.org/albums/168/medium.jpg?1263544312",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/168/large.jpg?1263544312",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/168/medium.jpg?1263544312",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/168/original.jpg?1263544312"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/168/"
+ },
+ {
+  "dest": "static/img/covers/169",
+  "urls": [
+   "https://web.archive.org/web/20120926162631id_/http://s3.amazonaws.com/dharmafish.org/albums/169/medium.jpg?1263461880",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/169/large.jpg?1263461880",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/169/medium.jpg?1263461880",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/169/original.jpg?1263461880"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/169/"
+ },
+ {
+  "dest": "static/img/covers/132",
+  "urls": [
+   "https://web.archive.org/web/20231116133118id_/http://s3.amazonaws.com/dharmafish.org/albums/132/medium.jpg?1261281660",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/132/large.jpg?1261281660",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/132/medium.jpg?1261281660",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/132/original.jpg?1261281660"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/132/"
+ },
+ {
+  "dest": "static/img/covers/173",
+  "urls": [
+   "https://web.archive.org/web/20120926162827id_/http://s3.amazonaws.com/dharmafish.org/albums/173/medium.jpg?1263487459",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/173/large.jpg?1263487459",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/173/medium.jpg?1263487459",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/173/original.jpg?1263487459"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/173/"
+ },
+ {
+  "dest": "static/img/covers/175",
+  "urls": [
+   "https://web.archive.org/web/20120926162926id_/http://s3.amazonaws.com/dharmafish.org/albums/175/medium.jpg?1263487502",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/175/large.jpg?1263487502",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/175/medium.jpg?1263487502",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/175/original.jpg?1263487502"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/175/"
+ },
+ {
+  "dest": "static/img/covers/176",
+  "urls": [
+   "https://web.archive.org/web/20120926012915id_/http://s3.amazonaws.com/dharmafish.org/albums/176/medium.jpg?1263544994",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/176/large.jpg?1263544994",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/176/medium.jpg?1263544994",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/176/original.jpg?1263544994"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/176/"
+ },
+ {
+  "dest": "static/img/covers/178",
+  "urls": [
+   "https://web.archive.org/web/20120924141126id_/http://s3.amazonaws.com/dharmafish.org/albums/178/medium.jpg?1261137986",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/178/large.jpg?1261137986",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/178/medium.jpg?1261137986",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/178/original.jpg?1261137986"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/178/"
+ },
+ {
+  "dest": "static/img/covers/199",
+  "urls": [
+   "https://web.archive.org/web/20120923151851id_/http://s3.amazonaws.com/dharmafish.org/albums/199/medium.jpg?1260892369",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/199/large.jpg?1260892369",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/199/medium.jpg?1260892369",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/199/original.jpg?1260892369"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/199/"
+ },
+ {
+  "dest": "static/img/covers/181",
+  "urls": [
+   "https://web.archive.org/web/20240425063018id_/http://s3.amazonaws.com/dharmafish.org/albums/181/medium.jpg?1263495900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/181/large.jpg?1263495900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/181/medium.jpg?1263495900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/181/original.jpg?1263495900"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/181/"
+ },
+ {
+  "dest": "static/img/covers/180",
+  "urls": [
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/180/large.gif?1443099703",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/180/medium.gif?1443099703",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/180/original.gif?1443099703"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/180/"
+ },
+ {
+  "dest": "static/img/covers/203",
+  "urls": [
+   "https://web.archive.org/web/20120926162847id_/http://s3.amazonaws.com/dharmafish.org/albums/203/medium.jpg?1263487819",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/203/large.jpg?1263487819",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/203/medium.jpg?1263487819",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/203/original.jpg?1263487819"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/203/"
+ },
+ {
+  "dest": "static/img/covers/194",
+  "urls": [
+   "https://web.archive.org/web/20120924140451id_/http://s3.amazonaws.com/dharmafish.org/albums/194/medium.jpg?1262943859",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/194/large.jpg?1262943859",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/194/medium.jpg?1262943859",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/194/original.jpg?1262943859"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/194/"
+ },
+ {
+  "dest": "static/img/covers/189",
+  "urls": [
+   "https://web.archive.org/web/20231116133120id_/http://s3.amazonaws.com/dharmafish.org/albums/189/medium.jpg?1262985900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/189/large.jpg?1262985900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/189/medium.jpg?1262985900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/189/original.jpg?1262985900"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/189/"
+ },
+ {
+  "dest": "static/img/covers/201",
+  "urls": [
+   "https://web.archive.org/web/20120926162601id_/http://s3.amazonaws.com/dharmafish.org/albums/201/medium.jpg?1263462108",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/201/large.jpg?1263462108",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/201/medium.jpg?1263462108",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/201/original.jpg?1263462108"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/201/"
+ },
+ {
+  "dest": "static/img/covers/202",
+  "urls": [
+   "https://web.archive.org/web/20120926162543id_/http://s3.amazonaws.com/dharmafish.org/albums/202/medium.jpg?1262796798",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/202/large.jpg?1262796798",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/202/medium.jpg?1262796798",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/202/original.jpg?1262796798"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/202/"
+ },
+ {
+  "dest": "static/img/covers/209",
+  "urls": [
+   "https://web.archive.org/web/20120923151828id_/http://s3.amazonaws.com/dharmafish.org/albums/209/medium.jpg?1260892029",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/209/large.jpg?1260892029",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/209/medium.jpg?1260892029",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/209/original.jpg?1260892029"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/209/"
+ },
+ {
+  "dest": "static/img/covers/210",
+  "urls": [
+   "https://web.archive.org/web/20120923151724id_/http://s3.amazonaws.com/dharmafish.org/albums/210/medium.jpg?1262985548",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/210/large.jpg?1262985548",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/210/medium.jpg?1262985548",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/210/original.jpg?1262985548"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/210/"
+ },
+ {
+  "dest": "static/img/covers/211",
+  "urls": [
+   "https://web.archive.org/web/20120922115629id_/http://s3.amazonaws.com/dharmafish.org/albums/211/large.jpg?1262985647",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/211/large.jpg?1262985647",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/211/medium.jpg?1262985647",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/211/original.jpg?1262985647"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/211/"
+ },
+ {
+  "dest": "static/img/covers/213",
+  "urls": [
+   "https://web.archive.org/web/20120927061919id_/http://s3.amazonaws.com/dharmafish.org/albums/213/medium.jpg?1262986359",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/213/large.jpg?1262986359",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/213/medium.jpg?1262986359",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/213/original.jpg?1262986359"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/213/"
+ },
+ {
+  "dest": "static/img/covers/214",
+  "urls": [
+   "https://web.archive.org/web/20120927062050id_/http://s3.amazonaws.com/dharmafish.org/albums/214/medium.jpg?1262986518",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/214/large.jpg?1262986518",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/214/medium.jpg?1262986518",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/214/original.jpg?1262986518"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/214/"
+ },
+ {
+  "dest": "static/img/covers/215",
+  "urls": [
+   "https://web.archive.org/web/20120922115635id_/http://s3.amazonaws.com/dharmafish.org/albums/215/large.jpg?1262986680",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/215/large.jpg?1262986680",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/215/medium.jpg?1262986680",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/215/original.jpg?1262986680"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/215/"
+ },
+ {
+  "dest": "static/img/covers/216",
+  "urls": [
+   "https://web.archive.org/web/20120926162625id_/http://s3.amazonaws.com/dharmafish.org/albums/216/medium.jpg?1263462306",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/216/large.jpg?1263462306",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/216/medium.jpg?1263462306",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/216/original.jpg?1263462306"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/216/"
+ },
+ {
+  "dest": "static/img/covers/217",
+  "urls": [
+   "https://web.archive.org/web/20120926162550id_/http://s3.amazonaws.com/dharmafish.org/albums/217/medium.jpg?1263545631",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/217/large.jpg?1263545631",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/217/medium.jpg?1263545631",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/217/original.jpg?1263545631"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/217/"
+ },
+ {
+  "dest": "static/img/covers/212",
+  "urls": [
+   "https://web.archive.org/web/20120923151940id_/http://s3.amazonaws.com/dharmafish.org/albums/212/medium.jpg?1262985784",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/212/large.jpg?1262985784",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/212/medium.jpg?1262985784",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/212/original.jpg?1262985784"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/212/"
+ },
+ {
+  "dest": "static/img/covers/221",
+  "urls": [
+   "https://web.archive.org/web/20120925074130id_/http://s3.amazonaws.com/dharmafish.org/albums/221/medium.jpg?1263486956",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/221/large.jpg?1263486956",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/221/medium.jpg?1263486956",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/221/original.jpg?1263486956"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/221/"
+ },
+ {
+  "dest": "static/img/covers/222",
+  "urls": [
+   "https://web.archive.org/web/20120924141039id_/http://s3.amazonaws.com/dharmafish.org/albums/222/medium.jpg?1263487165",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/222/large.jpg?1263487165",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/222/medium.jpg?1263487165",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/222/original.jpg?1263487165"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/222/"
+ },
+ {
+  "dest": "static/img/covers/223",
+  "urls": [
+   "https://web.archive.org/web/20120924140513id_/http://s3.amazonaws.com/dharmafish.org/albums/223/medium.jpg?1263496227",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/223/large.jpg?1263496227",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/223/medium.jpg?1263496227",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/223/original.jpg?1263496227"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/223/"
+ },
+ {
+  "dest": "static/img/covers/224",
+  "urls": [
+   "https://web.archive.org/web/20120926162835id_/http://s3.amazonaws.com/dharmafish.org/albums/224/medium.jpg?1263496512",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/224/large.jpg?1263496512",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/224/medium.jpg?1263496512",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/224/original.jpg?1263496512"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/224/"
+ },
+ {
+  "dest": "static/img/covers/226",
+  "urls": [
+   "https://web.archive.org/web/20120927062103id_/http://s3.amazonaws.com/dharmafish.org/albums/226/medium.jpg?1275644414",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/226/large.jpg?1275644415",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/226/medium.jpg?1275644415",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/226/original.jpg?1275644415"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/226/"
+ },
+ {
+  "dest": "static/img/covers/227",
+  "urls": [
+   "https://web.archive.org/web/20120927062114id_/http://s3.amazonaws.com/dharmafish.org/albums/227/medium.jpg?1275644776",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/227/large.jpg?1275644776",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/227/medium.jpg?1275644776",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/227/original.jpg?1275644776"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/227/"
+ },
+ {
+  "dest": "static/img/covers/228",
+  "urls": [
+   "https://web.archive.org/web/20120927061935id_/http://s3.amazonaws.com/dharmafish.org/albums/228/medium.jpg?1276637029",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/228/large.jpg?1276637030",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/228/medium.jpg?1276637030",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/228/original.jpg?1276637030"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/228/"
+ },
+ {
+  "dest": "static/img/covers/234",
+  "urls": [
+   "https://web.archive.org/web/20150120165955id_/http://s3.amazonaws.com/dharmafish.org/albums/234/medium.jpg?1417275254",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/234/large.jpg?1417275255",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/234/medium.jpg?1417275255",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/234/original.jpg?1417275255"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/234/"
+ },
+ {
+  "dest": "static/img/covers/229",
+  "urls": [
+   "https://web.archive.org/web/20120922120105id_/http://s3.amazonaws.com/dharmafish.org/albums/229/large.jpg?1282238542",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/229/large.jpg?1282238542",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/229/medium.jpg?1282238542",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/229/original.jpg?1282238542"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/229/"
+ },
+ {
+  "dest": "static/img/covers/231",
+  "urls": [
+   "https://web.archive.org/web/20170807052948id_/http://s3.amazonaws.com/dharmafish.org/albums/231/medium.jpg?1357911868",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/231/large.jpg?1357911868",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/231/medium.jpg?1357911868",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/231/original.jpg?1357911868"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/231/"
+ },
+ {
+  "dest": "static/img/covers/5",
+  "urls": [
+   "https://web.archive.org/web/20240110212124id_/http://s3.amazonaws.com/dharmafish.org/albums/5/medium.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/5/large.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/5/medium.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/5/original.jpg?1260891780"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/5/"
+ },
+ {
+  "dest": "static/img/covers/10",
+  "urls": [
+   "https://web.archive.org/web/20150522112026id_/http://s3.amazonaws.com/dharmafish.org/albums/10/large.jpg?1260891860",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/10/large.jpg?1260891840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/10/medium.jpg?1260891840",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/10/original.jpg?1260891840"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/10/"
+ },
+ {
+  "dest": "static/img/covers/14",
+  "urls": [
+   "https://web.archive.org/web/20240110212124id_/http://s3.amazonaws.com/dharmafish.org/albums/14/medium.jpg?1260891900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/14/large.jpg?1260891900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/14/medium.jpg?1260891900",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/14/original.jpg?1260891900"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/14/"
+ },
+ {
+  "dest": "static/img/covers/116",
+  "urls": [
+   "https://web.archive.org/web/20241004081238id_/http://s3.amazonaws.com/dharmafish.org/albums/116/medium.jpg?1263464820",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/116/large.jpg?1263464820",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/116/medium.jpg?1263464820",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/116/original.jpg?1263464820"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/116/"
+ },
+ {
+  "dest": "static/img/covers/114",
+  "urls": [
+   "https://web.archive.org/web/20240425063018id_/http://s3.amazonaws.com/dharmafish.org/albums/114/medium.jpg?1263464760",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/114/large.jpg?1263464760",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/114/medium.jpg?1263464760",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/114/original.jpg?1263464760"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/114/"
+ },
+ {
+  "dest": "static/img/covers/22",
+  "urls": [
+   "https://web.archive.org/web/20160306021104id_/http://s3.amazonaws.com/dharmafish.org/albums/22/medium.jpg?1260891960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/22/large.jpg?1260891960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/22/medium.jpg?1260891960",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/22/original.jpg?1260891960"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/22/"
+ },
+ {
+  "dest": "static/img/covers/60",
+  "urls": [
+   "https://web.archive.org/web/20240425063019id_/http://s3.amazonaws.com/dharmafish.org/albums/60/medium.jpg?1263464580",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/60/large.jpg?1263464580",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/60/medium.jpg?1263464580",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/60/original.jpg?1263464580"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/60/"
+ },
+ {
+  "dest": "static/img/covers/30",
+  "urls": [
+   "https://web.archive.org/web/20230627021330id_/http://s3.amazonaws.com/dharmafish.org/albums/30/medium.jpg?1260892200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/30/large.jpg?1260892200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/30/medium.jpg?1260892200",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/30/original.jpg?1260892200"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/30/"
+ },
+ {
+  "dest": "static/img/covers/62",
+  "urls": [
+   "https://web.archive.org/web/20240425062953id_/http://s3.amazonaws.com/dharmafish.org/albums/62/medium.jpg?1263464700",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/62/large.jpg?1263464700",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/62/medium.jpg?1263464700",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/62/original.jpg?1263464700"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/62/"
+ },
+ {
+  "dest": "static/img/covers/128",
+  "urls": [
+   "https://web.archive.org/web/20241004081218id_/http://s3.amazonaws.com/dharmafish.org/albums/128/medium.jpg?1263464880",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/128/large.jpg?1263464880",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/128/medium.jpg?1263464880",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/128/original.jpg?1263464880"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/128/"
+ },
+ {
+  "dest": "static/img/covers/6",
+  "urls": [
+   "https://web.archive.org/web/20240110203905id_/http://s3.amazonaws.com/dharmafish.org/albums/6/medium.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/6/large.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/6/medium.jpg?1260891780",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/6/original.jpg?1260891780"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/6/"
+ },
+ {
+  "dest": "static/img/covers/56",
+  "urls": [
+   "https://web.archive.org/web/20240110212538id_/http://s3.amazonaws.com/dharmafish.org/albums/56/medium.jpg?1262942400",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/56/large.jpg?1262942400",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/56/medium.jpg?1262942400",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/56/original.jpg?1262942400"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/56/"
+ },
+ {
+  "dest": "static/img/covers/15",
+  "urls": [
+   "https://web.archive.org/web/20240110212125id_/http://s3.amazonaws.com/dharmafish.org/albums/15/medium.jpg?1260892080",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/15/large.jpg?1260892080",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/15/medium.jpg?1260892080",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/15/original.jpg?1260892080"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/15/"
+ },
+ {
+  "dest": "static/img/covers/26",
+  "urls": [
+   "https://web.archive.org/web/20230627021330id_/http://s3.amazonaws.com/dharmafish.org/albums/26/medium.jpg?1260892020",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/26/large.jpg?1260892020",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/26/medium.jpg?1260892020",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/26/original.jpg?1260892020"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/26/"
+ },
+ {
+  "dest": "static/img/covers/25",
+  "urls": [
+   "https://web.archive.org/web/20240110212539id_/http://s3.amazonaws.com/dharmafish.org/albums/25/medium.jpg?1261281300",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/25/large.jpg?1261281300",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/25/medium.jpg?1261281300",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/25/original.jpg?1261281300"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/25/"
+ },
+ {
+  "dest": "static/img/covers/32",
+  "urls": [
+   "https://web.archive.org/web/20230926083203id_/http://s3.amazonaws.com/dharmafish.org/albums/32/medium.jpg?1261280700",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/32/large.jpg?1261280700",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/32/medium.jpg?1261280700",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/32/original.jpg?1261280700"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/32/"
+ },
+ {
+  "dest": "static/img/covers/111",
+  "urls": [
+   "https://web.archive.org/web/20240425062953id_/http://s3.amazonaws.com/dharmafish.org/albums/111/medium.jpg?1442962393",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/111/large.jpg?1442962393",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/111/medium.jpg?1442962393",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/111/original.jpg?1442962393"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/111/"
+ },
+ {
+  "dest": "static/img/covers/31",
+  "urls": [
+   "https://web.archive.org/web/20230926083145id_/http://s3.amazonaws.com/dharmafish.org/albums/31/medium.jpg?1261345560",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/31/large.jpg?1261345560",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/31/medium.jpg?1261345560",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/31/original.jpg?1261345560"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/31/"
+ },
+ {
+  "dest": "static/img/covers/85",
+  "urls": [
+   "https://web.archive.org/web/20231204182659id_/http://s3.amazonaws.com/dharmafish.org/albums/85/medium.jpg?1262945640",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/85/large.jpg?1262945640",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/85/medium.jpg?1262945640",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/85/original.jpg?1262945640"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/85/"
+ },
+ {
+  "dest": "static/img/covers/1",
+  "urls": [
+   "https://web.archive.org/web/20240425101445id_/http://s3.amazonaws.com/dharmafish.org/albums/1/medium.jpg?1261111140",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/1/large.jpg?1261111140",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/1/medium.jpg?1261111140",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/1/original.jpg?1261111140"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/1/"
+ },
+ {
+  "dest": "static/img/covers/96",
+  "urls": [
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/96/large.gif?1443099467",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/96/medium.gif?1443099467",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/96/original.gif?1443099467"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/96/"
+ },
+ {
+  "dest": "static/img/covers/233",
+  "urls": [
+   "https://web.archive.org/web/20170807052951id_/http://s3.amazonaws.com/dharmafish.org/albums/233/medium.jpg?1357924771",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/233/large.jpg?1357924771",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/233/medium.jpg?1357924771",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/233/original.jpg?1357924771"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/233/"
+ },
+ {
+  "dest": "static/img/wishes/5",
+  "urls": [
+   "https://web.archive.org/web/20220322111744id_/http://s3.amazonaws.com/dharmafish.org/wishes/5/large.jpg?1261624415",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/5/large.jpg?1261624415",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/5/medium.jpg?1261624415",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/5/original.jpg?1261624415"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/5/"
+ },
+ {
+  "dest": "static/img/wishes/6",
+  "urls": [
+   "https://web.archive.org/web/20220920221254id_/http://s3.amazonaws.com/dharmafish.org/wishes/6/large.gif?1261624335",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/6/large.gif?1261624335",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/6/medium.gif?1261624335",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/6/original.gif?1261624335"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/6/"
+ },
+ {
+  "dest": "static/img/wishes/24",
+  "urls": [
+   "https://web.archive.org/web/20220617062825id_/http://s3.amazonaws.com/dharmafish.org/wishes/24/large.gif?1261624458",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/24/large.gif?1261624458",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/24/medium.gif?1261624458",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/24/original.gif?1261624458"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/24/"
+ },
+ {
+  "dest": "static/img/wishes/29",
+  "urls": [
+   "https://web.archive.org/web/20220501075042id_/http://s3.amazonaws.com/dharmafish.org/wishes/29/large.jpg?1261624552",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/29/large.jpg?1261624552",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/29/medium.jpg?1261624552",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/29/original.jpg?1261624552"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/29/"
+ },
+ {
+  "dest": "static/img/wishes/34",
+  "urls": [
+   "https://web.archive.org/web/20220421105224id_/http://s3.amazonaws.com/dharmafish.org/wishes/34/large.jpg?1261624610",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/34/large.jpg?1261624610",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/34/medium.jpg?1261624610",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/34/original.jpg?1261624610"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/34/"
+ },
+ {
+  "dest": "static/img/wishes/39",
+  "urls": [
+   "https://web.archive.org/web/20220415195055id_/http://s3.amazonaws.com/dharmafish.org/wishes/39/large.jpg?1261624657",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/39/large.jpg?1261624657",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/39/medium.jpg?1261624657",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/39/original.jpg?1261624657"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/39/"
+ },
+ {
+  "dest": "static/img/wishes/41",
+  "urls": [
+   "https://web.archive.org/web/20220507071130id_/http://s3.amazonaws.com/dharmafish.org/wishes/41/large.gif?1261624728",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/41/large.gif?1261624728",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/41/medium.gif?1261624728",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/41/original.gif?1261624728"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/41/"
+ },
+ {
+  "dest": "static/img/wishes/42",
+  "urls": [
+   "https://web.archive.org/web/20220507071130id_/http://s3.amazonaws.com/dharmafish.org/wishes/42/large.jpg?1261624765",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/42/large.jpg?1261624765",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/42/medium.jpg?1261624765",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/42/original.jpg?1261624765"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/42/"
+ },
+ {
+  "dest": "static/img/wishes/43",
+  "urls": [
+   "https://web.archive.org/web/20220701211506id_/http://s3.amazonaws.com/dharmafish.org/wishes/43/large.jpg?1261624797",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/43/large.jpg?1261624797",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/43/medium.jpg?1261624797",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/43/original.jpg?1261624797"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/43/"
+ },
+ {
+  "dest": "static/img/wishes/44",
+  "urls": [
+   "https://web.archive.org/web/20220507071139id_/http://s3.amazonaws.com/dharmafish.org/wishes/44/large.gif?1261624901",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/44/large.gif?1261624901",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/44/medium.gif?1261624901",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/44/original.gif?1261624901"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/44/"
+ },
+ {
+  "dest": "static/img/wishes/45",
+  "urls": [
+   "https://web.archive.org/web/20220421105223id_/http://s3.amazonaws.com/dharmafish.org/wishes/45/large.jpg?1261624936",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/45/large.jpg?1261624936",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/45/medium.jpg?1261624936",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/45/original.jpg?1261624936"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/45/"
+ },
+ {
+  "dest": "static/img/wishes/46",
+  "urls": [
+   "https://web.archive.org/web/20220415195105id_/http://s3.amazonaws.com/dharmafish.org/wishes/46/large.jpg?1261624983",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/46/large.jpg?1261624983",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/46/medium.jpg?1261624983",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/46/original.jpg?1261624983"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/46/"
+ },
+ {
+  "dest": "static/img/wishes/47",
+  "urls": [
+   "https://web.archive.org/web/20220415195106id_/http://s3.amazonaws.com/dharmafish.org/wishes/47/large.jpg?1261625024",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/47/large.jpg?1261625024",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/47/medium.jpg?1261625024",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/47/original.jpg?1261625024"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/47/"
+ },
+ {
+  "dest": "static/img/wishes/49",
+  "urls": [
+   "https://web.archive.org/web/20220920221254id_/http://s3.amazonaws.com/dharmafish.org/wishes/49/large.jpg?1261625116",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/49/large.jpg?1261625116",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/49/medium.jpg?1261625116",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/49/original.jpg?1261625116"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/49/"
+ },
+ {
+  "dest": "static/img/wishes/50",
+  "urls": [
+   "https://web.archive.org/web/20220501075043id_/http://s3.amazonaws.com/dharmafish.org/wishes/50/large.jpg?1261625189",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/50/large.jpg?1261625189",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/50/medium.jpg?1261625189",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/50/original.jpg?1261625189"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/50/"
+ },
+ {
+  "dest": "static/img/wishes/51",
+  "urls": [
+   "https://web.archive.org/web/20220921190022id_/http://s3.amazonaws.com/dharmafish.org/wishes/51/large.jpg?1261625232",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/51/large.jpg?1261625232",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/51/medium.jpg?1261625232",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/51/original.jpg?1261625232"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/51/"
+ },
+ {
+  "dest": "static/img/wishes/52",
+  "urls": [
+   "https://web.archive.org/web/20220421105224id_/http://s3.amazonaws.com/dharmafish.org/wishes/52/large.jpg?1261625280",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/52/large.jpg?1261625280",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/52/medium.jpg?1261625280",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/52/original.jpg?1261625280"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/52/"
+ },
+ {
+  "dest": "static/img/wishes/53",
+  "urls": [
+   "https://web.archive.org/web/20220921190023id_/http://s3.amazonaws.com/dharmafish.org/wishes/53/large.gif?1261625350",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/53/large.gif?1261625350",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/53/medium.gif?1261625350",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/53/original.gif?1261625350"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/53/"
+ },
+ {
+  "dest": "static/img/wishes/54",
+  "urls": [
+   "https://web.archive.org/web/20220921190018id_/http://s3.amazonaws.com/dharmafish.org/wishes/54/large.gif?1261625416",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/54/large.gif?1261625416",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/54/medium.gif?1261625416",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/54/original.gif?1261625416"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/54/"
+ },
+ {
+  "dest": "static/img/wishes/40",
+  "urls": [
+   "https://web.archive.org/web/20220920221249id_/http://s3.amazonaws.com/dharmafish.org/wishes/40/large.jpg?1261624692",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/40/large.jpg?1261624692",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/40/medium.jpg?1261624692",
+   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/wishes/40/original.jpg?1261624692"
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/wishes/40/"
+ },
+ {
+  "dest": "static/img/covers/42",
+  "urls": [
+   "https://web.archive.org/web/20240425063018id_/http://s3.amazonaws.com/dharmafish.org/albums/42/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/42/"
+ },
+ {
+  "dest": "static/img/covers/45",
+  "urls": [
+   "https://web.archive.org/web/20240425062953id_/http://s3.amazonaws.com/dharmafish.org/albums/45/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/45/"
+ },
+ {
+  "dest": "static/img/covers/48",
+  "urls": [
+   "https://web.archive.org/web/20240425063536id_/http://s3.amazonaws.com/dharmafish.org/albums/48/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/48/"
+ },
+ {
+  "dest": "static/img/covers/52",
+  "urls": [
+   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/52/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/52/"
+ },
+ {
+  "dest": "static/img/covers/55",
+  "urls": [
+   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/55/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/55/"
+ },
+ {
+  "dest": "static/img/covers/67",
+  "urls": [
+   "https://web.archive.org/web/20240425063103id_/http://s3.amazonaws.com/dharmafish.org/albums/67/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/67/"
+ },
+ {
+  "dest": "static/img/covers/92",
+  "urls": [
+   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/92/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/92/"
+ },
+ {
+  "dest": "static/img/covers/103",
+  "urls": [
+   "https://web.archive.org/web/20230627021244id_/http://s3.amazonaws.com/dharmafish.org/albums/103/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/103/"
+ },
+ {
+  "dest": "static/img/covers/109",
+  "urls": [
+   "https://web.archive.org/web/20231215134028id_/http://s3.amazonaws.com/dharmafish.org/albums/109/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/109/"
+ },
+ {
+  "dest": "static/img/covers/118",
+  "urls": [
+   "https://web.archive.org/web/20240425063103id_/http://s3.amazonaws.com/dharmafish.org/albums/118/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/118/"
+ },
+ {
+  "dest": "static/img/covers/119",
+  "urls": [
+   "https://web.archive.org/web/20230627021244id_/http://s3.amazonaws.com/dharmafish.org/albums/119/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/119/"
+ },
+ {
+  "dest": "static/img/covers/120",
+  "urls": [
+   "https://web.archive.org/web/20230627021245id_/http://s3.amazonaws.com/dharmafish.org/albums/120/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/120/"
+ },
+ {
+  "dest": "static/img/covers/129",
+  "urls": [
+   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/129/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/129/"
+ },
+ {
+  "dest": "static/img/covers/135",
+  "urls": [
+   "https://web.archive.org/web/20231215134030id_/http://s3.amazonaws.com/dharmafish.org/albums/135/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/135/"
+ },
+ {
+  "dest": "static/img/covers/186",
+  "urls": [
+   "https://web.archive.org/web/20240425063305id_/http://s3.amazonaws.com/dharmafish.org/albums/186/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/186/"
+ },
+ {
+  "dest": "static/img/covers/190",
+  "urls": [
+   "https://web.archive.org/web/20231215134030id_/http://s3.amazonaws.com/dharmafish.org/albums/190/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/190/"
+ },
+ {
+  "dest": "static/img/covers/193",
+  "urls": [
+   "https://web.archive.org/web/20230627021244id_/http://s3.amazonaws.com/dharmafish.org/albums/193/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/193/"
+ },
+ {
+  "dest": "static/img/covers/198",
+  "urls": [
+   "https://web.archive.org/web/20231215134617id_/http://s3.amazonaws.com/dharmafish.org/albums/198/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/198/"
+ },
+ {
+  "dest": "static/img/covers/204",
+  "urls": [
+   "https://web.archive.org/web/20231215134137id_/http://s3.amazonaws.com/dharmafish.org/albums/204/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/204/"
+ },
+ {
+  "dest": "static/img/covers/207",
+  "urls": [
+   "https://web.archive.org/web/20230926083142id_/http://s3.amazonaws.com/dharmafish.org/albums/207/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/207/"
+ },
+ {
+  "dest": "static/img/covers/225",
+  "urls": [
+   "https://web.archive.org/web/20160306054530id_/http://s3.amazonaws.com/dharmafish.org/albums/225/medium."
+  ],
+  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/225/"
+ }
+]
