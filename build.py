@@ -339,7 +339,7 @@ def page(path, title, body, active="", description="", wide=False):
 <footer class="sitefoot">
   <div class="thought" data-thought><span class="thought-label">Thought for the day</span><div class="thought-body"></div></div>
   <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by Dzhon, Dzhrew, Dji, Dzhubchik, Maik and friends, 2001–2015. Restored as a static archive in 2026.</p>
-  <p><a href="{u('pages/introduction/')}">About this site</a> · <a href="{u('thoughts/')}">Thoughts</a> · <a href="{u('search/')}">Search</a></p>
+  <p><a href="{u('pages/introduction/')}">About this site</a> · <a href="{u('search/')}">Search</a></p>
 </footer>
 </body>
 </html>
