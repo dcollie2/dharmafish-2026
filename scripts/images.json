@@ -974,12 +974,8 @@
  {
   "dest": "static/img/covers/22",
   "urls": [
-   "https://web.archive.org/web/20160306021104id_/http://s3.amazonaws.com/dharmafish.org/albums/22/medium.jpg?1260891960",
-   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/22/large.jpg?1260891960",
-   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/22/medium.jpg?1260891960",
-   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/22/original.jpg?1260891960"
-  ],
-  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/22/"
+   "https://bg-aquarium.com/sites/default/files/album/2018-04/russ.jpg"
+  ]
  },
  {
   "dest": "static/img/covers/60",
@@ -1114,12 +1110,8 @@
  {
   "dest": "static/img/covers/1",
   "urls": [
-   "https://web.archive.org/web/20240425101445id_/http://s3.amazonaws.com/dharmafish.org/albums/1/medium.jpg?1261111140",
-   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/1/large.jpg?1261111140",
-   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/1/medium.jpg?1261111140",
-   "https://web.archive.org/web/2022id_/http://s3.amazonaws.com/dharmafish.org/albums/1/original.jpg?1261111140"
-  ],
-  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/1/"
+   "https://upload.wikimedia.org/wikipedia/ru/5/5d/Bratia.jpg"
+  ]
  },
  {
   "dest": "static/img/covers/233",
@@ -1353,32 +1345,11 @@
   "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/48/"
  },
  {
-  "dest": "static/img/covers/52",
-  "urls": [
-   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/52/medium."
-  ],
-  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/52/"
- },
- {
-  "dest": "static/img/covers/55",
-  "urls": [
-   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/55/medium."
-  ],
-  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/55/"
- },
- {
   "dest": "static/img/covers/67",
   "urls": [
    "https://web.archive.org/web/20240425063103id_/http://s3.amazonaws.com/dharmafish.org/albums/67/medium."
   ],
   "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/67/"
- },
- {
-  "dest": "static/img/covers/92",
-  "urls": [
-   "https://web.archive.org/web/20240425063207id_/http://s3.amazonaws.com/dharmafish.org/albums/92/medium."
-  ],
-  "cdx_prefix": "s3.amazonaws.com/dharmafish.org/albums/92/"
  },
  {
   "dest": "static/img/covers/103",

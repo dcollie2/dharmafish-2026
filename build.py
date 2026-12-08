@@ -140,8 +140,11 @@ BOBINA_CREDIT = ('Tape-only release. Photo: Jupiter-203-stereo reel-to-reel reco
                  '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.')
 
 
+TAPE_ONLY = set(load("tape_only")["ids"]) if os.path.exists(os.path.join(DATA, "tape_only.json")) else set()
+
+
 def is_bobina(a):
-    return (a.get("cover_file_name") or "").lower() == "bobina.gif"
+    return (a.get("cover_file_name") or "").lower() == "bobina.gif" or a["id"] in TAPE_ONLY
 
 
 def cover_file(a):
@@ -389,8 +392,8 @@ def page(path, title, body, active="", description="", wide=False, home=False):
     <div class="sitefoot-text">
       <p class="om">You have reached the bottom of the page. Om.</p>
       {'' if home else '<p class="thought" data-thought><span class="thought-label">Thought:</span> <span class="thought-body"></span></p>'}
-      <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by Dzhon, Dzhrew, Dji, Dzhubchik, Maik and friends, 2001–2015. Restored in 2026. Not affiliated with Akvarium, alas.</p>
-      <p class="foot-links"><a href="{u('pages/introduction/')}">About this site</a> <a href="{u('boris/')}">Visit with Boris</a> <a href="{u('thoughts/')}">Thoughts</a> <a href="{u('search/')}">Search</a></p>
+      <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by Dzhon, Dzhrew, Dji, Dzhubchik, Maik and friends, 2001–2015. Restored as a static archive in 2026.</p>
+      <p class="foot-links"><a href="{u('pages/introduction/')}">About this site</a> <a href="{u('boris/')}">Visit with Boris</a> <a href="{u('search/')}">Search</a></p>
     </div>
   </div>
 </footer>
