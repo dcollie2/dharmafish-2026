@@ -51,6 +51,12 @@ def strip_tags(s):
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
+def shorten(s, n):
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+
+
 def slugify(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "item"
@@ -281,29 +287,68 @@ def clean_html(s):
 
 
 # ---------------------------------------------------------------- layout
+# Main navigation: each pill carries one of the auspicious symbols cut from the 2002 banner.
 NAV = [
-    ("albums/", "Albums"),
-    ("categories/", "Stuffography"),
-    ("songs/", "Songs"),
-    ("translations/", "Translations"),
-    ("musicians/", "Musicians"),
-    ("ziggurat/", "Ziggurat"),
-    ("wishes/", "Wishes"),
+    ("albums/", "Albums", "symbol-1.png"),
+    ("categories/", "Stuffography", "symbol-3.png"),
+    ("songs/", "Songs", "symbol-2.png"),
+    ("translations/", "Translations", "symbol-4.png"),
+    ("musicians/", "Musicians", "symbol-5.png"),
+    ("wishes/", "Wish List", "symbol-7.png"),
 ]
-SECTIONS = []  # extra sections from data/sections/*.json, added to NAV below
+# Everything else lives under "More"; extra sections from data/sections/ are added in main().
+MORE = [
+    ("ziggurat/", "Pilgrim’s Ziggurat"),
+    ("boris/", "Visit with Boris"),
+    ("pages/ivanov/", "Ivanov’s Beatles"),
+    ("thoughts/", "Thoughts"),
+    ("pages/introduction/", "About this site"),
+]
+SECTIONS = []  # extra sections from data/sections/*.json
 
 ICON_SEARCH = ('<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" '
                'fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" '
                'stroke-width="2" stroke-linecap="round"/></svg>')
+ICON_MENU = ('<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" '
+             'stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>')
+FONTS = ("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500"
+         "&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap")
 
 
-def page(path, title, body, active="", description="", wide=False):
+def orn(name):
+    return u("img/ornament/" + name)
+
+
+def tracking_strip():
+    return (f'<div class="tracking"><p><strong>CURRENTLY TRACKING:</strong> {len(albums)} albums, {len(musicians)} musicians, '
+            f'{len(songs)} songs, {len(translations)} translations, {len(wishes)} Wishes and MORE!!!'
+            f'<span data-birthday hidden></span></p></div>')
+
+
+def page(path, title, body, active="", description="", wide=False, home=False):
     full_title = f"{title} · {SITE_TITLE}" if title else f"{SITE_TITLE} · {TAGLINE}"
     desc = esc(description or "An English-language guide to Akvarium (Aquarium) and Boris Grebenshikov: "
                "album reviews, lyrics, translations and musicians.")
+    more_active = any(active == p for p, _ in MORE)
     nav = "".join(
-        f'<li><a href="{u(p)}"{" aria-current=page" if active == p else ""}>{esc(label)}</a></li>'
-        for p, label in NAV)
+        f'<li><a class="pill" href="{u(p)}"{" aria-current=page" if active == p else ""}>'
+        f'<img src="{orn(icon)}" alt="" width="26" height="26">{esc(label)}</a></li>'
+        for p, label, icon in NAV)
+    more = "".join(f'<li><a href="{u(p)}"{" aria-current=page" if active == p else ""}>{esc(label)}</a></li>' for p, label in MORE)
+    nav += (f'<li class="more"><details><summary class="pill{" on" if more_active else ""}">'
+            f'<img src="{orn("symbol-6.png")}" alt="" width="26" height="26">More</summary>'
+            f'<ul class="more-list">{more}</ul></details></li>')
+    if home:
+        aside = (f'<div class="bubble-wrap"><div class="bubble" data-thought><span class="bubble-label">Thought</span>'
+                 f'<div class="thought-body">{clean_html(thoughts[0]["quote"]) if thoughts else ""}</div>'
+                 f'<button type="button" class="linkish" data-thought-next hidden>Another thought, please</button></div>'
+                 f'<img class="buddha" src="{orn("buddha.png")}" alt="" width="56" height="65"></div>')
+    else:
+        aside = f"""<form class="header-search" action="{u('search/')}" role="search">
+      <label class="visually-hidden" for="hq">Search the site</label>
+      <input id="hq" name="q" type="search" placeholder="Search albums, songs, lyrics…" autocomplete="off">
+      <button type="submit" aria-label="Search">{ICON_SEARCH}</button>
+    </form>"""
     doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -311,32 +356,43 @@ def page(path, title, body, active="", description="", wide=False):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{desc}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{u('assets/site.css')}">
 <link rel="icon" href="{u('assets/favicon.svg')}" type="image/svg+xml">
 <script>window.SITE_BASE={json.dumps(BASE)};</script>
 <script src="{u('assets/site.js')}" defer></script>
 </head>
-<body>
+<body class="{'home' if home else ''}">
 <a class="skip" href="#main">Skip to content</a>
+{tracking_strip() if home else ""}
 <header class="masthead">
   <div class="masthead-inner">
-    <a class="brand" href="{u()}"><span class="brand-mark" aria-hidden="true">☸</span><span class="brand-text"><span class="brand-title">The Bodhisattvas of Babylon</span><span class="brand-tag">{TAGLINE}</span></span></a>
-    <form class="header-search" action="{u('search/')}" role="search">
-      <label class="visually-hidden" for="hq">Search the site</label>
-      <input id="hq" name="q" type="search" placeholder="Search albums, songs, lyrics…" autocomplete="off">
-      <button type="submit" aria-label="Search">{ICON_SEARCH}</button>
-    </form>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="sitenav">Menu</button>
+    <a class="scroll" href="{u()}"><img src="{orn('thangka-boris.jpg')}" alt="Home: Boris painted as a thangka deity" width="250" height="394"></a>
+    <div class="brand">
+      {'<p class="kicker">Akvarium for the English speaker · since 1998</p>' if home else ''}
+      <a class="brand-title" href="{u()}">The Bodhisattvas of Babylon</a>
+      <p class="brand-tag">{TAGLINE}</p>
+    </div>
+    {aside}
+    <button class="nav-toggle" aria-expanded="false" aria-controls="sitenav" aria-label="Menu">{ICON_MENU}</button>
   </div>
   <nav id="sitenav" class="sitenav" aria-label="Main"><ul>{nav}</ul></nav>
 </header>
-<main id="main" class="{'wide' if wide else ''}">
+<main id="main" class="{'wide' if wide else ''}{' home-main' if home else ''}">
 {body}
 </main>
 <footer class="sitefoot">
-  <div class="thought" data-thought><span class="thought-label">Thought for the day</span><div class="thought-body"></div></div>
-  <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by Dzhon, Dzhrew, Dji, Dzhubchik, Maik and friends, 2001–2015. Restored as a static archive in 2026.</p>
-  <p><a href="{u('pages/introduction/')}">About this site</a> · <a href="{u('thoughts/')}">Thoughts</a> · <a href="{u('search/')}">Search</a></p>
+  <div class="sitefoot-inner">
+    <img class="buddha" src="{orn('buddha.png')}" alt="" width="48" height="56">
+    <div class="sitefoot-text">
+      <p class="om">You have reached the bottom of the page. Om.</p>
+      {'' if home else '<p class="thought" data-thought><span class="thought-label">Thought:</span> <span class="thought-body"></span></p>'}
+      <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by Dzhon, Dzhrew, Dji, Dzhubchik, Maik and friends, 2001–2015. Restored in 2026. Not affiliated with Akvarium, alas.</p>
+      <p class="foot-links"><a href="{u('pages/introduction/')}">About this site</a> <a href="{u('boris/')}">Visit with Boris</a> <a href="{u('thoughts/')}">Thoughts</a> <a href="{u('search/')}">Search</a></p>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
@@ -365,6 +421,23 @@ def rating_badge(a):
     return f'<a class="badge {cls}" href="{u("ziggurat/")}#{r["slug"]}">{mark}{esc(r["label"])}</a>'
 
 
+def zigg_svg(level, cls="zigg"):
+    """The Ziggurat as five steps, lit up to the album's level (1 = bottom step)."""
+    steps = [(0, 12, 30, 4), (3, 9, 24, 3), (6, 6, 18, 3), (9, 3, 12, 3), (12, 0, 6, 3)]
+    rects = "".join(f'<rect x="{x}" y="{y}" width="{w}" height="{h}"{" class=on" if i < level else ""}/>'
+                    for i, (x, y, w, h) in enumerate(steps))
+    return f'<svg class="{cls}" viewBox="0 0 30 16" width="30" height="16" aria-hidden="true">{rects}</svg>'
+
+
+def card_level(a):
+    r = rating_by_id.get(a.get("rating_id"))
+    if not r:
+        return ""
+    if r["slug"] == "do-not-buy-this":
+        return f'<span class="card-level bad">{esc(r["label"])}</span>'
+    return f'<span class="card-level">{zigg_svg(num(r["id"], 0))}{esc(r["label"])}</span>'
+
+
 def album_card(a):
     y = year(a)
     ru = (a["russian_title"] or "").strip()
@@ -373,8 +446,8 @@ def album_card(a):
             f'<a href="{u("albums/" + a["id"] + "/")}">{cover_html(a)}'
             f'<span class="card-title">{esc(a["title"].strip())}</span>'
             f'{f"<span class=card-ru lang=ru>{esc(ru)}</span>" if ru else ""}'
-            f'<span class="card-meta">{esc(y)}{" · " + esc(cat["title"]) if cat else ""}</span></a>'
-            f'{rating_badge(a)}</li>')
+            f'{card_level(a)}'
+            f'<span class="card-meta">{esc(y)}{" · " + esc(cat["title"]) if cat else ""}</span></a></li>')
 
 
 def album_grid(items):
@@ -387,44 +460,96 @@ def build_home():
     featured.sort(key=lambda a: -num(a["release_year"], 0))
     welcome = clean_html(next((p["contents"] for p in pages.values() if p["title"] == "Welcome"), ""))
     stats = [
-        ("albums/", len(albums), "albums, books & films reviewed"),
+        ("albums/", len(albums), "albums, books & films"),
         ("songs/", len(songs), "songs with lyrics"),
         ("translations/", len(translations), "English translations"),
-        ("musicians/", len(musicians), "musicians"),
+        ("wishes/", len(wishes), "wishes, none granted"),
     ]
     stat_html = "".join(f'<a class="stat" href="{u(h)}"><strong>{n}</strong><span>{esc(l)}</span></a>' for h, n, l in stats)
     cats = "".join(
         f'<li><a href="{u("categories/" + c["id"] + "/")}">{esc(c["title"])}<span>{len(albums_by_cat[c["id"]])}</span></a></li>'
         for c in categories if albums_by_cat[c["id"]])
+    # the Ziggurat, drawn top step first; the sub-basement hangs underneath
+    steps = []
+    for r in sorted(ratings, key=lambda r: (r["slug"] == "do-not-buy-this", -num(r["id"]))):
+        n = sum(1 for a in albums.values() if a["rating_id"] == r["id"])
+        cls = "pit" if r["slug"] == "do-not-buy-this" else f"step step-{r['id']}"
+        steps.append(f'<a class="{cls}" href="{u("ziggurat/")}#{r["slug"]}">{esc(r["label"])} <small>{n}</small></a>')
+    # newest wish: the Tchoo Advisory by default, a random illustrated wish when JS runs
+    wl = [w for w in wishes if wish_file(w)]
+    wish_json = json.dumps([{"t": w["title"], "d": shorten(strip_tags(w["description"]), 180), "i": u(wish_file(w)), "id": w["id"]} for w in wl],
+                           ensure_ascii=False).replace("</", "<\\/")
+    w0 = next((w for w in wl if w["id"] == "44"), wl[0] if wl else None)
+    wish_html = ""
+    if w0:
+        wish_html = f"""<section class="sheet side-card wish-card" data-wish>
+  <h2>From the wish list</h2>
+  <p class="small muted">Merchandise the band has sadly never made.</p>
+  <a class="wish-link" href="{u('wishes/')}#wish-{w0['id']}"><img class="sticker" src="{u(wish_file(w0))}" alt="" loading="lazy">
+  <strong class="wish-title">{esc(w0['title'])}</strong></a>
+  <p class="wish-desc">{esc(shorten(strip_tags(w0['description']), 180))}</p>
+  <p class="small"><a href="{u('wishes/')}">All {len(wishes)} wishes</a></p>
+  <script type="application/json" data-wishes>{wish_json}</script>
+</section>"""
+    n_ivanov = sum(1 for t in translations if t["ivanov"] == "t")
     body = f"""
-<section class="hero">
+<div class="home-grid">
+<div class="home-col">
+<section class="sheet hero">
   <h1>Welcome, pilgrim</h1>
   <div class="lead">{welcome}</div>
   <form class="hero-search" action="{u('search/')}" role="search">
     <label class="visually-hidden" for="q2">Search</label>
     <input id="q2" name="q" type="search" placeholder="Try “Сайгон”, “Equinox” or “kazoo”">
-    <button type="submit">Search</button>
+    <button type="submit">Seek</button>
   </form>
   <div class="stats">{stat_html}</div>
 </section>
-<section>
-  <h2>New from the Ziggurat</h2>
+<section class="sheet">
+  <div class="sheet-head"><h2>Fresh from the Ziggurat</h2><a href="{u('categories/')}">All {len(albums)} in the Stuffography</a></div>
   {album_grid(featured)}
 </section>
+<section class="sheet dark climb">
+  <div class="climb-text">
+    <h2>Climb the Ziggurat</h2>
+    <p>Where to start, and how far up to go. Every album sits on a level; new pilgrims begin at the bottom step. The pit underneath holds the albums we beg you not to buy.</p>
+  </div>
+  <nav class="ziggurat-steps" aria-label="Ziggurat levels">{"".join(steps)}</nav>
+</section>
 <div class="two-col">
-<section class="panel">
+<section class="sheet">
   <h2>Stuffography</h2>
   <p>Every Akvarium-related record, book and film we could find, sorted into the levels of Babylon.</p>
   <ul class="cat-list">{cats}</ul>
 </section>
-<section class="panel">
+<section class="sheet">
   <h2>New here?</h2>
-  <p>Start with <a href="{u('pages/introduction/')}">The Almost Complete List of All Akvarium Stuff</a>, our handbook for new acolytes. Then climb the <a href="{u('ziggurat/')}">Pilgrim’s Ziggurat</a> of recommended albums, browse the <a href="{u('translations/')}">song translations</a>, take the <a href="{u('pages/ivanov/')}">Ivanov’s Beatles</a> challenge, or ponder our <a href="{u('wishes/')}">wish list</a> of things that ought to exist.</p>
+  <p>Start with <a href="{u('pages/introduction/')}">The Almost Complete List of All Akvarium Stuff</a>, our handbook for new acolytes. Then climb the <a href="{u('ziggurat/')}">Pilgrim’s Ziggurat</a> of recommended albums, browse the <a href="{u('translations/')}">song translations</a>, or ponder our <a href="{u('wishes/')}">wish list</a> of things that ought to exist.</p>
   <p>Confused by the vocabulary? The <a href="{u('glossary/')}">Glossary</a> explains tchoo, wilburizers and the lingham. For context, see the <a href="{u('timeline/')}">Russian Rock Timeline</a>, and for more reading, the <a href="{u('resources/')}">Resources</a>.</p>
 </section>
 </div>
+</div>
+<aside class="home-side">
+<section class="sheet side-card boris-card">
+  <h2>Visit with Boris</h2>
+  <img class="boris-face" src="{orn('boris.gif')}" alt="Boris Grebenshikov, chin on hand, waiting for your move" width="170" height="170" loading="lazy">
+  <p class="boris-line">“Let’s drink tea. Your move.”</p>
+  <a class="button" href="{u('boris/')}#checkers"><img src="{orn('boris-piece.gif')}" alt="" width="24" height="24">Play checkers with Boris</a>
+  <a class="button ghost" href="{u('boris/')}#ask">Ask Boris (da or nyet)</a>
+  <a class="button ghost" href="{u('boris/')}#name">Get your Akvarium name</a>
+</section>
+{wish_html}
+<section class="sheet side-card ivanov-card">
+  <img src="{orn('wheel-of-life.webp')}" alt="The Tibetan Wheel of Life" width="96" height="123" loading="lazy">
+  <div>
+    <h2>Ivanov’s Beatles</h2>
+    <p>Translate the Beatles back out of Russian without peeking. {n_ivanov} brave attempts so far. <a href="{u('pages/ivanov/')}">Try your luck</a></p>
+  </div>
+</section>
+</aside>
+</div>
 """
-    page("", "", body, active="")
+    page("", "", body, active="", home=True)
 
 
 def build_albums():
@@ -457,8 +582,6 @@ def build_albums():
         if cat:
             facts.append(("Category", f'<a href="{u("categories/" + cat["id"] + "/")}">{esc(cat["title"])}</a>'))
         r = rating_by_id.get(a["rating_id"])
-        if r:
-            facts.append(("Ziggurat level", rating_badge(a)))
         if a["guru_certified"] == "t":
             facts.append(("Guru certified", "Yes"))
         if (a["reviewer"] or "").strip():
@@ -478,7 +601,7 @@ def build_albums():
                 extra = f' <span class="ru" lang="ru">{esc(sub)}</span>' if sub else ""
                 badge = ' <span class="mini" title="Has an English translation">EN</span>' if trans_by_song.get(s["id"]) else ""
                 items.append(f'<li value="{num(t["track_number"], 0) or ""}"><a href="{u("songs/" + s["id"] + "/")}">{esc(main)}</a>{extra}{badge}</li>')
-            track_html = f'<section class="panel"><h2>Tracks</h2><ol class="tracklist">{"".join(items)}</ol></section>'
+            track_html = f'<section class="side-block"><h2>Tracks</h2><ol class="tracklist">{"".join(items)}</ol></section>'
 
         gl = gigs_by_album.get(aid, [])
         gig_html = ""
@@ -489,26 +612,68 @@ def build_albums():
                 role = (g["description"] or "").strip() or (m["plays"] or "").strip()
                 items.append(f'<li><a href="{u("musicians/" + m["id"] + "/")}">{esc(musician_name(m))}</a>'
                              f'{f" <span class=role>{esc(role)}</span>" if role else ""}</li>')
-            gig_html = f'<section class="panel"><h2>Musicians</h2><ul class="people">{"".join(items)}</ul></section>'
+            gig_html = f'<section class="side-block"><h2>Musicians</h2><ul class="people">{"".join(items)}</ul></section>'
+
+        shelf_html = ""
+        if cat:
+            shelf = albums_by_cat[cat["id"]]
+            i = shelf.index(a)
+            links = []
+            if i > 0:
+                links.append(f'<a href="{u("albums/" + shelf[i - 1]["id"] + "/")}">← {esc(shelf[i - 1]["title"].strip())}</a>')
+            if i < len(shelf) - 1:
+                links.append(f'<a href="{u("albums/" + shelf[i + 1]["id"] + "/")}">{esc(shelf[i + 1]["title"].strip())} →</a>')
+            if links:
+                shelf_html = f'<section class="side-block shelf"><h2>Wander the shelf</h2><p>{"<br>".join(links)}</p></section>'
+
+        level_html = ""
+        sticker = ""
+        if r:
+            lid = num(r["id"], 0)
+            if r["slug"] == "do-not-buy-this":
+                level_html = (f'<div class="level-panel bad"><span class="pit-mark" aria-hidden="true">⚠</span><p><strong>{esc(r["label"])}</strong>'
+                              f'The damp sub-basement of the Ziggurat. Abandon hope, all ye who enter here. '
+                              f'<a href="{u("ziggurat/")}#{r["slug"]}">How the Ziggurat works</a></p></div>')
+            else:
+                bars = "".join(f'<span class="{"on" if s == lid else ""}" style="width:{100 - (s - 1) * 20}%"></span>' for s in range(1, 6))
+                blurb = {"1": "The first step: a fine place for new pilgrims to begin.",
+                         "2": "The second step, once the first mysteries are yours.",
+                         "3": "Halfway up. Wayward, wonderful, not a first purchase.",
+                         "4": "High and abstruse, for the deeply devoted.",
+                         "5": "The dizzy summit. Beautiful, excruciating, or both."}.get(r["id"], "")
+                level_html = (f'<div class="level-panel"><div class="level-steps" aria-hidden="true">{bars}</div>'
+                              f'<p><strong>{esc(r["label"])} level</strong>{blurb} <a href="{u("ziggurat/")}#{r["slug"]}">How the Ziggurat works</a></p></div>')
+            if r["slug"] == "initiate":
+                sticker = '<span class="sticker-badge">Start here</span>'
 
         review = clean_html(a["review"])
         short = clean_html(a["short_review"])
         notes = clean_html(a["boris_notes"])
+        notes_html = ""
+        if notes:
+            notes_html = (f'<section class="boris-says"><img src="{orn("boris-piece.gif")}" alt="" width="66" height="66">'
+                          f'<div class="speech"><h2>Boris says</h2><div class="prose">{notes}</div></div></section>')
+        side = track_html + gig_html + shelf_html
         body = f"""{crumbs(("albums/", "Albums"), (("categories/" + cat["id"] + "/") if cat else None, cat["title"] if cat else ""), (None, a["title"].strip()))}
 <article class="album">
   <div class="album-head">
-    <div class="album-cover">{cover_html(a, "cover big")}{f'<p class="credit">{BOBINA_CREDIT}</p>' if cover_file(a) == BOBINA else ""}</div>
+    <div class="album-cover">{cover_html(a, "cover big")}{sticker}{f'<p class="credit">{BOBINA_CREDIT}</p>' if cover_file(a) == BOBINA else ""}</div>
     <div class="album-info">
       <h1>{esc(a["title"].strip())}</h1>
       {f'<p class="ru-title" lang="ru">{esc(ru)}</p>' if ru else ""}
       {f'<p class="translit">{esc(tr)}</p>' if tr and tr != a["title"].strip() else ""}
       <dl class="facts">{fact_html}</dl>
-      {f'<div class="short-review">{short}</div>' if short else ""}
+      {level_html}
     </div>
   </div>
-  {f'<section class="prose review"><h2>Review</h2>{review}</section>' if review else ""}
-  {f'<section class="prose notes"><h2>Boris notes</h2>{notes}</section>' if notes else ""}
-  <div class="two-col">{track_html}{gig_html}</div>
+  <div class="album-body{' no-side' if not side else ''}">
+    <div class="album-main">
+      {f'<div class="short-review">{short}</div>' if short else ""}
+      {f'<section class="prose review"><h2>Review</h2>{review}</section>' if review else ""}
+      {notes_html}
+    </div>
+    {f'<aside class="album-side">{side}</aside>' if side else ""}
+  </div>
 </article>
 """
         page(f"albums/{aid}", a["title"].strip(), body, active="albums/",
@@ -856,6 +1021,95 @@ def build_search():
         json.dump([clean_html(t["quote"]) for t in thoughts], f, ensure_ascii=False)
 
 
+# The 2001 Akvarium Name Generator's 90 names, in their original order so old visitors keep
+# their names. Empty slots ("propose a name" in 2001) are left as None.
+AKV_NAMES = [None, "Ol’ Vinyl Pants", None, None, "Belomorinator", "Navigatinator", "Bananan", "Lastochka", "Llar", "Zvezda",
+             "Shtyor!", "The Pivonator", "Mochalka Boy", "Chucho Luvver", "Stingray’s Hussy", "Boris Jr.", "Post-kh’American",
+             "Hopping Swallow", "Rastaman", "104 Heads", "Electric Pupster", "Underpaid Engineer", "Chief of the Border",
+             "Partisan of the 3/4 Moon", "Rooftop Smoker", "Abstract of Woman", "Count Garcia", "Drunken Emir", "Child of December",
+             "Don’t make me Paranoid", "Hoy", "Rutman’s Beheader", "Not-The-Compte", "The Woman Snake", "The Rock-n-roll Slayer",
+             "Polar Worker", "Golden Horse", "Tchoooo!", "Gippopotam", "Portwein", "Fastest Fish", "The Dilettante",
+             "Bolshoi Ling-ham", "Voronin", "STARRY Bog", "Railroad Water", "Hierophant", "Babylon’s Librarian", "The 14th",
+             "The Drunken Watchman", "Ivanov, Jr.", "Little Forelock", "Hoochie Mama", "Ivan Chai", "Unfortunate Count",
+             "2-12-85-06", "Flying Angel", "Mon Amour", "The Friendly Doctor", "The Friendly Musician", "Milady",
+             "The Third Beautiful Woman", "Drunken Hunter", "Mongol Shuudan", "The Frontier God", "Enlightened Colonel",
+             "Bodhisattva Wannabe", "Bryan Enoski", "Yemakha", "David Byrneski", "Wreath-crafting Raven", "Astute Ficus", "Jah",
+             "2nd Fastest Airplane", "Fire-maned Lion", "Angel of the Regional Hangover", "Old Chief Nine-arrows", "The City Cat",
+             "Axe-wielding Swallow", "Dubbear’s Nemesis", "Heaven’s Flautist", None, None, None, "Ranger Rynok", None, None, None,
+             None, None]
+
+
+def build_boris():
+    names = json.dumps(AKV_NAMES, ensure_ascii=False).replace("</", "<\\/")
+    body = f"""{crumbs((None, "Visit with Boris"))}
+<section class="boris-hero">
+  <img src="{orn('boris.gif')}" alt="Boris Grebenshikov, chin on hand" width="220" height="223">
+  <div>
+    <h1>Visit with Boris</h1>
+    <p class="intro">Back from 2001: Boris will gladly play checkers, answer your questions, or tell you who you really are. Tea is implied.</p>
+    <p class="jump"><a href="#checkers">Checkers</a> <a href="#ask">Ask Boris</a> <a href="#name">Your Akvarium name</a></p>
+  </div>
+</section>
+
+<section class="sheet game" id="checkers">
+  <h2>Play checkers with Boris</h2>
+  <p class="muted small">You are the pilgrims, moving up the board. Click a piece, then click where it should go. Jumps are allowed but not required; after a jump you may keep jumping or click your piece to stop.</p>
+  <div class="checkers" data-checkers>
+    <div class="board" role="grid" aria-label="Checkers board"></div>
+    <div class="checkers-side">
+      <p class="boris-says-line" aria-live="polite" data-checkers-msg>Make your move. Davai.</p>
+      <p class="tally"><span data-count-you>12</span> pilgrims · <span data-count-me>12</span> Borises</p>
+      <button type="button" class="button ghost" data-checkers-reset>Start the game over</button>
+    </div>
+  </div>
+  <noscript><p>The checkers game needs JavaScript.</p></noscript>
+</section>
+
+<div class="two-col">
+<section class="sheet game" id="ask">
+  <h2>Ask Boris</h2>
+  <p class="muted small">A question with a yes-or-no answer works best. He has been known to elaborate.</p>
+  <form class="ask-form" data-ask>
+    <label for="askq">Your question</label>
+    <input id="askq" name="q" type="text" placeholder="Will there be a new Akvarium album this year?" autocomplete="off" required>
+    <button type="submit" class="button">Ask</button>
+  </form>
+  <p class="oracle" aria-live="polite" data-ask-answer></p>
+</section>
+
+<section class="sheet game" id="name">
+  <h2>Your Akvarium name</h2>
+  <p class="muted small">Plug in your first and last name and Boris will give you your Akvarium name. Same algorithm as 2001, so old pilgrims keep their names.</p>
+  <form class="name-form" data-namegen>
+    <label for="fn">First name</label><input id="fn" name="first" type="text" autocomplete="given-name">
+    <label for="ln">Last name</label><input id="ln" name="last" type="text" autocomplete="family-name">
+    <button type="submit" class="button">Davai</button>
+  </form>
+  <p class="oracle" aria-live="polite" data-namegen-out></p>
+  <script type="application/json" data-names>{names}</script>
+</section>
+</div>"""
+    page("boris", "Visit with Boris", body, active="boris/",
+         description="Play checkers with Boris, ask him a question, or get your Akvarium name.")
+
+
+def build_birthdays():
+    out = []
+    from datetime import timedelta
+    for m in musicians.values():
+        if not m["birthday"]:
+            continue
+        try:
+            d = datetime.strptime(m["birthday"][:19], "%Y-%m-%d %H:%M:%S")
+        except ValueError:
+            continue
+        if d.hour >= 12:  # stored at 21:00 the evening before (Moscow offset)
+            d = d + timedelta(days=1)
+        out.append({"n": musician_name(m), "u": u(f"musicians/{m['id']}/"), "m": d.month, "d": d.day})
+    with open(os.path.join(OUT, "assets", "birthdays.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False)
+
+
 def build_404():
     page("404.html", "Lost in Babylon", f"""<section class="hero small"><h1>Lost in Babylon</h1>
 <p>This page isn’t here. Maybe it never was; maybe it went the way of the Original Line-up.</p>
@@ -871,13 +1125,12 @@ def main():
     sdir = os.path.join(DATA, "sections")
     if os.path.isdir(sdir):
         pre = [json.load(open(os.path.join(sdir, fn), encoding="utf-8")) for fn in os.listdir(sdir) if fn.endswith(".json")]
-        for sec in sorted(pre, key=lambda x: (x.get("order", 99), x["title"])):
-            NAV.insert(len(NAV) - 1, ((sec.get("slug") or slugify(sec["title"])) + "/", sec["title"]))
-    NAV[:] = [n for n in NAV if n[0] != "ziggurat/"]  # reachable from the home page, album pages and badges
+        for i, sec in enumerate(sorted(pre, key=lambda x: (x.get("order", 99), x["title"]))):
+            MORE.insert(i, ((sec.get("slug") or slugify(sec["title"])) + "/", sec["title"]))
     build_sections()
     build_home(); build_albums(); build_categories(); build_songs(); build_translations()
     build_musicians(); build_ziggurat(); build_wishes(); build_pages(); build_thoughts()
-    build_search(); build_404()
+    build_boris(); build_search(); build_birthdays(); build_404()
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     covers = sum(1 for a in albums.values() if cover_file(a))
