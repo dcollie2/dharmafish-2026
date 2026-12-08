@@ -392,7 +392,7 @@ def page(path, title, body, active="", description="", wide=False, home=False):
     <div class="sitefoot-text">
       <p class="om">You have reached the bottom of the page. Om.</p>
       {'' if home else '<p class="thought" data-thought><span class="thought-label">Thought:</span> <span class="thought-body"></span></p>'}
-      <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by Dzhon, Dzhrew, Dji, Dzhubchik, Maik and friends, 2001–2015. Restored as a static archive in 2026.</p>
+      <p>An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written by the community of Bodhisattvi. Restored as a static archive in 2026.</p>
       <p class="foot-links"><a href="{u('pages/introduction/')}">About this site</a> <a href="{u('boris/')}">Visit with Boris</a> <a href="{u('search/')}">Search</a></p>
     </div>
   </div>
