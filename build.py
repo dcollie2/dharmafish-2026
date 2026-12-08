@@ -128,7 +128,19 @@ def song_label(s):
 
 
 # ---------------------------------------------------------------- images
+BOBINA = "img/bobina-jupiter-203.jpg"
+BOBINA_CREDIT = ('Tape-only release. Photo: Jupiter-203-stereo reel-to-reel recorder (Kyiv, 1979) by PVE, '
+                 '<a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%82%D1%83%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D1%84%D0%BE%D0%BD_%22%D0%AE%D0%BF%D0%B8%D1%82%D0%B5%D1%80-203-%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BE%22.jpg" rel="noopener">Wikimedia Commons</a>, '
+                 '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.')
+
+
+def is_bobina(a):
+    return (a.get("cover_file_name") or "").lower() == "bobina.gif"
+
+
 def cover_file(a):
+    if is_bobina(a) and os.path.exists(os.path.join(STATIC, BOBINA)):
+        return BOBINA
     for ext in ("jpg", "jpeg", "png", "gif", "webp"):
         if os.path.exists(os.path.join(STATIC, "img/covers", f"{a['id']}.{ext}")):
             return f"img/covers/{a['id']}.{ext}"
@@ -485,7 +497,7 @@ def build_albums():
         body = f"""{crumbs(("albums/", "Albums"), (("categories/" + cat["id"] + "/") if cat else None, cat["title"] if cat else ""), (None, a["title"].strip()))}
 <article class="album">
   <div class="album-head">
-    <div class="album-cover">{cover_html(a, "cover big")}</div>
+    <div class="album-cover">{cover_html(a, "cover big")}{f'<p class="credit">{BOBINA_CREDIT}</p>' if cover_file(a) == BOBINA else ""}</div>
     <div class="album-info">
       <h1>{esc(a["title"].strip())}</h1>
       {f'<p class="ru-title" lang="ru">{esc(ru)}</p>' if ru else ""}

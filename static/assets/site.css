@@ -335,3 +335,5 @@ main.wide { max-width: 1180px; }
 .sitefoot a:hover { background: var(--coral); }
 .thought { background: rgba(0,0,0,.18); border-radius: var(--radius); padding: 1rem 1.4rem; color: #fff; text-shadow: 1px 1px 2px rgba(0,0,0,.5); }
 .thought-label { color: var(--gold); text-shadow: none; }
+.credit { font-size: .75rem; color: var(--muted); margin: .5rem 0 0; line-height: 1.35; }
+.card img.cover[src$="bobina-jupiter-203.jpg"], .cover.big[src$="bobina-jupiter-203.jpg"] { object-position: center 40%; }
