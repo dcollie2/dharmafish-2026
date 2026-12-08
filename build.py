@@ -134,8 +134,11 @@ BOBINA_CREDIT = ('Tape-only release. Photo: Jupiter-203-stereo reel-to-reel reco
                  '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.')
 
 
+TAPE_ONLY = set(load("tape_only")["ids"]) if os.path.exists(os.path.join(DATA, "tape_only.json")) else set()
+
+
 def is_bobina(a):
-    return (a.get("cover_file_name") or "").lower() == "bobina.gif"
+    return (a.get("cover_file_name") or "").lower() == "bobina.gif" or a["id"] in TAPE_ONLY
 
 
 def cover_file(a):
