@@ -192,7 +192,7 @@ OLD_IDS = {"album": {}, "song": {}, "musician": {}}
 if os.path.exists(os.path.join(DATA, "old_id_map.json")):
     OLD_IDS = load("old_id_map")
 OLD_SECTIONS = {"1012": "resources/", "1013": "pages/introduction/", "1014": "wishes/", "1015": "musicians/",
-                "1018": "categories/", "1019": "songs/", "1021": "translations/", "1022": "", "1024": "thoughts/",
+                "1018": "categories/", "1019": "songs/", "1021": "translations/", "1022": "", "1024": "", "1017": "guestbook/",
                 "1030": "glossary/", "1031": "timeline/"}
 
 INTERNAL = re.compile(
@@ -304,7 +304,7 @@ MORE = [
     ("ziggurat/", "Pilgrim’s Ziggurat"),
     ("boris/", "Visit with Boris"),
     ("pages/ivanov/", "Ivanov’s Beatles"),
-    ("thoughts/", "Thoughts"),
+    ("guestbook/", "Guestbook archive"),
     ("pages/introduction/", "About this site"),
 ]
 SECTIONS = []  # extra sections from data/sections/*.json
@@ -886,13 +886,67 @@ def build_pages():
         if p["title"] == "Welcome":
             continue
         body = f"""{crumbs((None, p["title"]))}
-<article class="prose page"><h1>{esc(p["title"])}</h1>{clean_html(p["contents"])}</article>"""
+<article class="prose page"><h1>{esc(p["title"])}</h1>{clean_html(p["contents"])}</article>{ivanov_entries() if slug == "ivanov" else ""}"""
         page(f"pages/{slug}", p["title"], body)
 
 
-def build_thoughts():
-    qs = "".join(f"<blockquote>{clean_html(t['quote'])}</blockquote>" for t in thoughts)
-    page("thoughts", "Thoughts", f'{crumbs((None, "Thoughts"))}<h1>Thoughts</h1><p class="intro">Fragments, quotes and koans that used to rotate through the sidebar.</p><div class="thoughts">{qs}</div>')
+def ivanov_entries():
+    iv = sorted((t for t in translations if t["ivanov"] == "t"), key=lambda t: t["created_at"] or "")
+    out = []
+    for t in iv:
+        s = songs.get(t["song_id"])
+        if not s:
+            continue
+        en = (s["english_title"] or "").strip()
+        ru = (s["title"] or "").strip()
+        who = esc((t["translator"] or "Anonymous").strip())
+        when = (t["created_at"] or "")[:4]
+        tnotes = clean_html(t["notes"])
+        out.append(f'<article class="translation" id="t{t["id"]}"><header><h3><a href="{u("songs/" + t["song_id"] + "/")}#t{t["id"]}">{esc(en or ru)}</a>'
+                   f'{f" <small lang=ru>({esc(ru)})</small>" if en and ru else ""}</h3>'
+                   f'<p class="byline">by {who}{f" · {when}" if when else ""}</p></header>'
+                   f'<div class="verse">{clean_html(t["translation"])}</div>'
+                   f'{f"<details class=tnotes><summary>Translator’s notes</summary><div class=prose>{tnotes}</div></details>" if tnotes else ""}</article>')
+    if not out:
+        return ""
+    return f'<section class="ivanov-entries"><h2>The entries ({len(out)})</h2>{"".join(out)}</section>'
+
+
+def build_guestbook():
+    if not os.path.exists(os.path.join(DATA, "guestbook.json")):
+        return
+    posts = load("guestbook")["posts"]
+    by_year = {}
+    for g in posts:
+        by_year.setdefault((g["created"] or "????")[:4], []).append(g)
+    years = sorted(y for y in by_year if y.isdigit())
+    intro = ('<p class="intro">The dharmafish guestbook, 1999 to 2006: greetings, arguments, concert reports and lost-tape hunts '
+             f'from {len(posts):,} visitors. It is a read-only archive now. Email addresses have been removed and spam weeded out.</p>')
+
+    def yearnav(cur):
+        return '<nav class="yearnav" aria-label="Years">' + " ".join(
+            f'<span class="yr on">{y}</span>' if y == cur else f'<a class="yr" href="{u("guestbook/" + y + "/")}">{y}</a>' for y in years) + "</nav>"
+
+    def site_link(url):
+        url = (url or "").strip()
+        if not re.match(r"https?://[^\s\"'<>]+$", url) or url.rstrip("/") in ("http:", "https:", "http://", "https://"):
+            return ""
+        label = re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
+        return f' · <a href="{esc(url)}" rel="nofollow ugc noopener">{esc(label[:50])}</a>'
+
+    rows = "".join(f'<li><a href="{u("guestbook/" + y + "/")}">{y}</a> <small>{len(by_year[y]):,} posts</small></li>' for y in years)
+    page("guestbook", "Guestbook archive", f'{crumbs((None, "Guestbook archive"))}<h1>Guestbook archive</h1>{intro}{yearnav(None)}<ul class="gb-years">{rows}</ul>')
+    for y in years:
+        items = []
+        for g in by_year[y]:
+            name = esc((g["name"] or "Anonymous").strip()) or "Anonymous"
+            subj = esc((g["subject"] or "").strip())
+            d = g["created"] or ""
+            items.append(f'<article class="gb-post" id="g{g["old_id"]}"><header><strong>{name}</strong>'
+                         f'<span class="gb-meta"> · <time datetime="{d[:10]}">{d[:10]}</time>{site_link(g.get("url"))}</span>'
+                         f'{f"<h3>{subj}</h3>" if subj else ""}</header><div class="prose">{clean_html(g["message"])}</div></article>')
+        page(f"guestbook/{y}", f"Guestbook {y}", f'{crumbs(("guestbook/", "Guestbook archive"), (None, y))}<h1>Guestbook {y}</h1>'
+             f'{yearnav(y)}<div class="gb-list">{"".join(items)}</div>{yearnav(y)}', active="guestbook/")
 
 
 def build_sections():
@@ -1132,7 +1186,7 @@ def main():
             MORE.insert(i, ((sec.get("slug") or slugify(sec["title"])) + "/", sec["title"]))
     build_sections()
     build_home(); build_albums(); build_categories(); build_songs(); build_translations()
-    build_musicians(); build_ziggurat(); build_wishes(); build_pages(); build_thoughts()
+    build_musicians(); build_ziggurat(); build_wishes(); build_pages(); build_guestbook()
     build_boris(); build_search(); build_birthdays(); build_404()
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
