@@ -1,16 +1,9 @@
 static/img/covers/56
-static/img/legacy/Ticket
-static/img/legacy/acoustic
-static/img/legacy/bardoii
 static/img/legacy/bg-demon
 static/img/legacy/bg-noise
-static/img/legacy/buddha
-static/img/legacy/candle
 static/img/legacy/dvakapitanadva_anim
 static/img/legacy/innokenty-looks-at-stars
 static/img/legacy/kuntskamera
 static/img/legacy/kuryokhin_bg
-static/img/legacy/listen
 static/img/legacy/midi
-static/img/legacy/toke2
 static/img/legacy/young-innokenty-boards-tram
