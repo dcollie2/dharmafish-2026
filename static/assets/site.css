@@ -279,3 +279,21 @@ section + section { margin-top: 1.5rem; }
 .thought:empty, .thought[hidden] { display: none; }
 .thought-label { display: block; font-family: var(--sans); font-style: normal; font-size: .7rem; text-transform: uppercase; letter-spacing: .12em; color: var(--gold); margin-bottom: .3rem; }
 .thought p { margin: 0; }
+
+/* ---------- extra sections (glossary, resources, timeline) */
+.jump { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .5rem 0 1rem; font-weight: 600; }
+.jump a { text-decoration: none; }
+.entry-group { margin-top: 1.5rem; }
+.entry-group > h2 { margin-bottom: .6rem; }
+.entry { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.1rem 1.4rem; margin-bottom: .9rem; scroll-margin-top: 8rem; }
+.entry:target { outline: 3px solid var(--gold); }
+.entry h3 { font-size: 1.2rem; }
+.entry-links { font-size: .9rem; margin: .6rem 0 0; }
+.entry .meta, .byline { color: var(--muted); font-size: .9rem; }
+.note { color: var(--muted); font-size: .95rem; }
+.timeline .entry-group { position: relative; padding-left: 1.6rem; border-left: 3px solid var(--teal-soft); margin-left: .4rem; }
+.timeline .entry-group > h2 { margin-left: -1.6rem; padding-left: 1.6rem; position: relative; }
+.timeline .entry { position: relative; }
+.timeline .entry::before { content: ""; position: absolute; left: -2.15rem; top: 1.35rem; width: 13px; height: 13px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--paper); }
+.entry-date { margin: 0 0 .2rem; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--teal); }
+@media (prefers-color-scheme: dark) { .entry-date { color: #8fd3cc; } }

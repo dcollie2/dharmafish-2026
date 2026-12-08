@@ -167,6 +167,13 @@ if os.path.exists(_legacy_manifest):
             for k in item["match"]:
                 LEGACY_IMG[k] = item["path"]
 
+OLD_IDS = {"album": {}, "song": {}, "musician": {}}
+if os.path.exists(os.path.join(DATA, "old_id_map.json")):
+    OLD_IDS = load("old_id_map")
+OLD_SECTIONS = {"1012": "resources/", "1013": "pages/introduction/", "1014": "wishes/", "1015": "musicians/",
+                "1018": "categories/", "1019": "songs/", "1021": "translations/", "1022": "", "1024": "thoughts/",
+                "1030": "glossary/", "1031": "timeline/"}
+
 INTERNAL = re.compile(
     r'^(?:(?:\.\./)+|/|https?://(?:www\.)?dharmafish\.(?:org|com)/)'
     r'(albums|songs|musicians|categories|translations|wishes|pages)(?:/([\w-]+))?/?$')
@@ -190,6 +197,18 @@ def rewrite_href(h):
         if not ident:
             return u(f"{kind}/")
         return None
+    cm = re.search(r"content_id=(\d+)", h)
+    if cm and re.search(r"dharmafish|\.htm", h):
+        cid = cm.group(1)
+        if cid in OLD_IDS["album"]:
+            return u(f"albums/{OLD_IDS['album'][cid]}/")
+        if cid in OLD_IDS["song"]:
+            return u(f"songs/{OLD_IDS['song'][cid]}/")
+        if cid in OLD_IDS["musician"]:
+            return u(f"musicians/{OLD_IDS['musician'][cid]}/")
+    lm = re.search(r"/s(\d{4})/\w+_list\.htm", h) or re.search(r"^(?:\.\./)*s(\d{4})/\w+_list\.htm", h)
+    if lm and lm.group(1) in OLD_SECTIONS:
+        return u(OLD_SECTIONS[lm.group(1)])
     if re.search(r"dharmafish\.(org|com)|\.htm|^\.\./|^img/", h):
         if "ivanovs_beatles" in h:
             return u("pages/ivanov/")
@@ -386,6 +405,7 @@ def build_home():
 <section class="panel">
   <h2>New here?</h2>
   <p>Start with <a href="{u('pages/introduction/')}">The Almost Complete List of All Akvarium Stuff</a>, our handbook for new acolytes. Then climb the <a href="{u('ziggurat/')}">Pilgrim’s Ziggurat</a> of recommended albums, browse the <a href="{u('translations/')}">song translations</a>, take the <a href="{u('pages/ivanov/')}">Ivanov’s Beatles</a> challenge, or ponder our <a href="{u('wishes/')}">wish list</a> of things that ought to exist.</p>
+  <p>Confused by the vocabulary? The <a href="{u('glossary/')}">Glossary</a> explains tchoo, wilburizers and the lingham. For context, see the <a href="{u('timeline/')}">Russian Rock Timeline</a>, and for more reading, the <a href="{u('resources/')}">Resources</a>.</p>
 </section>
 </div>
 """
@@ -696,31 +716,64 @@ def build_sections():
     sdir = os.path.join(DATA, "sections")
     if not os.path.isdir(sdir):
         return
-    for fn in sorted(os.listdir(sdir)):
-        if not fn.endswith(".json"):
-            continue
-        sec = json.load(open(os.path.join(sdir, fn), encoding="utf-8"))
+    secs = [json.load(open(os.path.join(sdir, fn), encoding="utf-8")) for fn in sorted(os.listdir(sdir)) if fn.endswith(".json")]
+    secs.sort(key=lambda x: (x.get("order", 99), x["title"]))
+    for sec in secs:
         slug = sec.get("slug") or slugify(sec["title"])
+        inline = sec.get("inline")
+        used = set()
+        for it in sec.get("items", []):
+            base = it.get("slug") or slugify(it["title"])
+            sl, n = base, 2
+            while sl in used:
+                sl, n = f"{base}-{n}", n + 1
+            used.add(sl)
+            it["slug"] = sl
+            it["_href"] = f"{slug}/#{sl}" if inline and not it.get("article") else f"{slug}/{sl}/"
         groups = defaultdict(list)
         for it in sec.get("items", []):
-            it.setdefault("slug", slugify(it["title"]))
             groups[it.get("group", "")].append(it)
         parts = []
+        jump = ""
+        if len(groups) > 3:
+            jump = '<nav class="jump" aria-label="Jump to">' + "".join(
+                f'<a href="#g-{slugify(g)}">{esc(g)}</a>' for g in groups if g) + "</nav>"
         for gname, its in groups.items():
-            lis = "".join(
-                f'<li data-text="{esc((it["title"] + " " + strip_tags(it.get("body", ""))).lower())}"><a href="{u(f"{slug}/{it["slug"]}/")}"><span class="song-ru">{esc(it["title"])}</span>'
-                f'{f"<span class=song-en>{esc(strip_tags(it.get("summary") or it.get("body", ""))[:140])}</span>" if it.get("summary") or it.get("body") else ""}</a>'
-                f'{f"<a class=ext href={esc(it["url"])} rel=noopener>link</a>" if it.get("url") else ""}</li>'
-                for it in its)
-            parts.append((f"<h2>{esc(gname)}</h2>" if gname else "") + f'<ul class="songlist">{lis}</ul>')
+            head = f'<h2 id="g-{slugify(gname)}">{esc(gname)}</h2>' if gname else ""
+            if inline:
+                arts = []
+                for it in its:
+                    links = []
+                    if it.get("article"):
+                        links.append(f'<a href="{u(slug + "/" + it["slug"] + "/")}">Read the article</a>')
+                    if it.get("url"):
+                        links.append(f'<a href="{esc(it["url"])}" rel="noopener">Original site</a>')
+                    if it.get("archive_url"):
+                        links.append(f'<a href="{esc(it["archive_url"])}" rel="noopener">Archived copy</a>')
+                    arts.append(f'<article class="entry" id="{it["slug"]}" data-text="{esc((it["title"] + " " + strip_tags(it.get("body", ""))).lower())}">'
+                                f'{f"<p class=entry-date>{esc(it["date"])}</p>" if it.get("date") else ""}'
+                                f'<h3>{esc(it["title"])}</h3><div class="prose">{clean_html(it.get("body", ""))}</div>'
+                                f'{"<p class=entry-links>" + " · ".join(links) + "</p>" if links else ""}</article>')
+                parts.append(f'<section class="entry-group">{head}{"".join(arts)}</section>')
+            else:
+                lis = "".join(
+                    f'<li data-text="{esc((it["title"] + " " + strip_tags(it.get("body", ""))).lower())}"><a href="{u(it["_href"])}"><span class="song-ru">{esc(it["title"])}</span>'
+                    f'{f"<span class=song-en>{esc(strip_tags(it.get("summary") or it.get("body", ""))[:140])}</span>" if it.get("summary") or it.get("body") else ""}</a></li>'
+                    for it in its)
+                parts.append(head + f'<ul class="songlist">{lis}</ul>')
+        cls = "timeline" if sec.get("layout") == "timeline" else ""
+        filt = "" if sec.get("layout") == "timeline" else f'<div class="toolbar"><label class="filter-text grow"><span class="visually-hidden">Filter</span><input type="search" data-list-filter="#seclist" placeholder="Filter {esc(sec["title"].lower())}"></label></div>'
         body = f"""{crumbs((None, sec["title"]))}<h1>{esc(sec["title"])}</h1>
 <div class="prose intro">{clean_html(sec.get("intro", ""))}</div>
-<div class="toolbar"><label class="filter-text grow"><input type="search" data-list-filter="#seclist" placeholder="Filter"></label></div>
-<div id="seclist">{"".join(parts)}</div><p class="empty" hidden>Nothing matches.</p>"""
+{jump}{filt}
+<div id="seclist" class="{cls}">{"".join(parts)}</div><p class="empty" hidden>Nothing matches.</p>"""
         page(slug, sec["title"], body, active=slug + "/")
         for it in sec.get("items", []):
+            if inline and not it.get("article"):
+                continue
+            content = it.get("article") or it.get("body", "")
             body = f"""{crumbs((slug + "/", sec["title"]), (None, it["title"]))}
-<article class="prose page"><h1>{esc(it["title"])}</h1>{clean_html(it.get("body", ""))}
+<article class="prose page"><h1>{esc(it["title"])}</h1>{clean_html(content)}
 {f'<p><a href="{esc(it["url"])}" rel="noopener">{esc(it["url"])}</a></p>' if it.get("url") else ""}</article>"""
             page(f"{slug}/{it['slug']}", it["title"], body, active=slug + "/")
         SECTIONS.append((slug + "/", sec["title"], sec, slug))
@@ -778,10 +831,12 @@ def build_search():
         idx.append({"t": "page", "u": f"wishes/#wish-{w['id']}", "h": w["title"], "s": "Wish list", "k": "", "x": strip_tags(w["description"])})
     for href, title, sec, slug in SECTIONS:
         for it in sec.get("items", []):
-            idx.append({"t": "page", "u": f"{slug}/{it['slug']}/", "h": it["title"], "s": title, "k": "", "x": strip_tags(it.get("body", ""))})
+            idx.append({"t": "page", "u": it["_href"], "h": it["title"], "s": title, "k": it.get("group", ""), "x": strip_tags(it.get("body", "") + " " + it.get("article", ""))})
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     with open(os.path.join(OUT, "assets", "search-index.json"), "w", encoding="utf-8") as f:
         json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
+    with open(os.path.join(OUT, "assets", "old-ids.json"), "w", encoding="utf-8") as f:
+        json.dump({"ids": OLD_IDS, "sections": OLD_SECTIONS}, f, separators=(",", ":"))
     with open(os.path.join(OUT, "assets", "thoughts.json"), "w", encoding="utf-8") as f:
         json.dump([clean_html(t["quote"]) for t in thoughts], f, ensure_ascii=False)
 
@@ -789,6 +844,7 @@ def build_search():
 def build_404():
     page("404.html", "Lost in Babylon", f"""<section class="hero small"><h1>Lost in Babylon</h1>
 <p>This page isn’t here. Maybe it never was; maybe it went the way of the Original Line-up.</p>
+<p data-old-redirect hidden>This looks like an address from the old site. Taking you to its new home…</p>
 <p><a class="button" href="{u()}">Back to the start</a> <a class="button ghost" href="{u('search/')}">Search</a></p></section>""")
 
 
@@ -797,9 +853,13 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(STATIC, OUT, dirs_exist_ok=True)
+    sdir = os.path.join(DATA, "sections")
+    if os.path.isdir(sdir):
+        pre = [json.load(open(os.path.join(sdir, fn), encoding="utf-8")) for fn in os.listdir(sdir) if fn.endswith(".json")]
+        for sec in sorted(pre, key=lambda x: (x.get("order", 99), x["title"])):
+            NAV.insert(len(NAV) - 1, ((sec.get("slug") or slugify(sec["title"])) + "/", sec["title"]))
+    NAV[:] = [n for n in NAV if n[0] != "ziggurat/"]  # reachable from the home page, album pages and badges
     build_sections()
-    for href, title, _, _ in SECTIONS:
-        NAV.insert(len(NAV) - 1, (href, title))
     build_home(); build_albums(); build_categories(); build_songs(); build_translations()
     build_musicians(); build_ziggurat(); build_wishes(); build_pages(); build_thoughts()
     build_search(); build_404()

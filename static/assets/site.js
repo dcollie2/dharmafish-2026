@@ -180,3 +180,28 @@
     if (input.value) run();
   }
 })();
+
+// Old-site addresses (pre-2009 CMS and the Rails site) land on the 404 page: send them to their new home.
+(function () {
+  var note = document.querySelector("[data-old-redirect]");
+  if (!note) return;
+  var BASE = window.SITE_BASE || "/";
+  var path = location.pathname, q = new URLSearchParams(location.search);
+  var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) : path.replace(/^\//, "");
+  fetch(BASE + "assets/old-ids.json").then(function (r) { return r.json(); }).then(function (m) {
+    var dest = null, cid = q.get("content_id");
+    if (cid) {
+      if (m.ids.album[cid]) dest = "albums/" + m.ids.album[cid] + "/";
+      else if (m.ids.song[cid]) dest = "songs/" + m.ids.song[cid] + "/";
+      else if (m.ids.musician[cid]) dest = "musicians/" + m.ids.musician[cid] + "/";
+    }
+    var sec = rel.match(/^s(\d{4})\//);
+    if (!dest && sec && sec[1] in m.sections) dest = m.sections[sec[1]];
+    if (!dest && /ivanovs_beatles/.test(rel)) dest = "pages/ivanov/";
+    if (!dest && /^resource_categories/.test(rel)) dest = "resources/";
+    if (!dest && /^(topics|guest_book|index\.htm)/.test(rel)) dest = "";
+    var rails = rel.match(/^(albums|songs|musicians|categories)\/(\d+)\/?$/);
+    if (!dest && rails && !/\/$/.test(rel)) dest = rel + "/";
+    if (dest !== null) { note.hidden = false; location.replace(BASE + dest); }
+  }).catch(function () {});
+})();

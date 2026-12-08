@@ -1,0 +1,148 @@
+{
+ "title": "Timeline",
+ "slug": "timeline",
+ "order": 3,
+ "inline": true,
+ "layout": "timeline",
+ "intro": "<p>A Russian Rock Timeline, 1957–1991. Incomplete and biased towards our predilections and obsessions. Page numbers refer to Artemy Troitsky’s <em>Back in the USSR</em>.</p>",
+ "items": [
+  {
+   "title": "7th International Festival of Youth",
+   "group": "1950s",
+   "date": "1957",
+   "body": "Foreign visitors bring new influences to Moscow. According to Troitsky, this marks the end of the Stilyagi period as some of the Stilyagi ways move into the mainstream. After this, the hipsters divide into jazz-loving Shtatniki and rock 'n roll loving Beatniki. (Troitsky, 18)"
+  },
+  {
+   "title": "First Soviet Rock Group: The Revengers",
+   "group": "1960s",
+   "date": "1961",
+   "body": "In Riga, Latvia, \"The Revengers\" play rock 'n roll & R&B."
+  },
+  {
+   "title": "First \"Vocal Instrumental Ensembles\"",
+   "group": "1960s",
+   "date": "1966",
+   "body": "<blockquote>The Soviet Ministry of Culture sponsors the first vocal instrumental ensembles, the official euphemism for rock-and-roll bands. (Ryback, 239)</blockquote>"
+  },
+  {
+   "title": "\"The first positive article about The Beatles\" published...",
+   "group": "1960s",
+   "date": "1968",
+   "body": "...in <em>Musical Life</em>. (Troitsky, 27) The Soviet powers-that-be have ceased to fear jazz. If The Beatles get mainstreamed, can the \"amateur\" groups who adore them be far behind?"
+  },
+  {
+   "title": "Pickup Madness",
+   "group": "1960s",
+   "date": "July 1968",
+   "body": "<blockquote>Moscow police report that nearly every public telephone in the Soviet capital has been rendered inoperable by aspiring rock musicians who have pilfered the electronic parts to convert acoustic guitars into electric guitars. (Ryback, 241)"
+  },
+  {
+   "title": "First \"Discotheque\" opens in Moscow",
+   "group": "1970s",
+   "date": "1972",
+   "body": "The playlist includes Jethro Tull, Pink Floyd, Yes, and King Crimson, along with learned lectures on their history from Troitsky. (Troitsky, 32-33)"
+  },
+  {
+   "title": "Arsenal forms in Moscow",
+   "group": "1970s",
+   "date": "1972",
+   "body": "Alexey Kozlov, a jazz musician, helps move rock further into the mainstream. His band covers Blood Sweat & Tears, Chicago, and the 'Jesus Christ Superstar'. (Troitsky, 33)"
+  },
+  {
+   "title": "First Officially-released Soviet Rock Album",
+   "group": "1970s",
+   "date": "1973",
+   "body": "<em>How Beautiful is this World</em> by David Tukhmanov released by Melodiya (which is Russian for \"the only show in town\")."
+  },
+  {
+   "title": "Sladkaya N \"released\"",
+   "group": "1970s",
+   "date": "1979",
+   "body": "Maik begins the Magnitizdat."
+  },
+  {
+   "title": "Tblisi Festival",
+   "group": "1980s",
+   "date": "March 1980",
+   "body": "This concert marks Mashina Vremini's \"breakthrough into the official music scene\" (Ryback, 156) and gets Akvarium banned. After the concert, Boris Grebenshikov is kicked out of the komsomol and fired from his job. They take menial jobs and spend more time on their music."
+  },
+  {
+   "title": "John Lennon Murdered",
+   "group": "1980s",
+   "date": "December 1980",
+   "body": "<blockquote>Lennon's death is mourned at official and unofficial levels... thousands of fans gather to publicly mourn Lennon's death. (Ryback 245)</blockquote>"
+  },
+  {
+   "title": "Leningrad Rock Club Founded",
+   "group": "1980s",
+   "date": "1981",
+   "body": ""
+  },
+  {
+   "title": "Soviet Press attacks Mashina Vremeni",
+   "group": "1980s",
+   "date": "April 1982",
+   "body": "The Soviet press attacks Mashina vremeni and \"elicits a flood of 250,000 letters of protest, some bearing as many as one hundred signatures.\" (Ryback ,246)"
+  },
+  {
+   "title": "Order 361",
+   "group": "1980s",
+   "date": "July 1984",
+   "body": "<blockquote>Soviets issue order 361: \"For Organizing the Activities of Vocal Instrumental Ensembles and Improving the Ideological-Artistic Level of their Repertoires.\" Order 361 strikes terror among Soviet rock bands and leads to the disbanding of numerous groups. (Rybeck, 246)</blockquote>"
+  },
+  {
+   "title": "Red Wave Released",
+   "group": "1980s",
+   "date": "1985",
+   "body": ""
+  },
+  {
+   "title": "Avtograf plays at Live Aid",
+   "group": "1980s",
+   "date": "August 1985",
+   "body": ""
+  },
+  {
+   "title": "Official release of A Hard Day's Night",
+   "group": "1980s",
+   "date": "March 1986",
+   "body": "Twenty-two years after its release in the UK and US, Melodiya releases the Beatles' <em>A Hard Day's Night</em>."
+  },
+  {
+   "title": "First Novosibirsk Rok Festival",
+   "group": "1980s",
+   "date": "1987",
+   "body": "The birth and death of punk occurs in Russia in 25 minutes as Grazhdanskaya Oborona hits the stage and the organizers pull the plug. Everything after that is post-punk."
+  },
+  {
+   "title": "Melodiya releases an Akvarium album",
+   "group": "1980s",
+   "date": "March 1987",
+   "body": "Band members stand in line to buy their own album."
+  },
+  {
+   "title": "Melodiya Signs McCartney, Acknowledges the 80's",
+   "group": "1980s",
+   "date": "June 1988",
+   "body": "<blockquote>Melodiya releases albums by eight underground Leningrad bands, including KINO, Strange Games, Alisa, and Aquarium. Melodiya also announces an exclusive recording deal with former Beatle Paul McCartney. (Ryback 248)</blockquote>"
+  },
+  {
+   "title": "Boris Grebenshikov signs with CBS",
+   "group": "1980s",
+   "date": "1989",
+   "body": "Free at last! The worldwide adoption of Russian Rock is imminent! Who can resist it?"
+  },
+  {
+   "title": "Viktor Tsoi dies in car crash",
+   "group": "1990s",
+   "date": "August 1990",
+   "body": "...and becomes immortal. Tsoi is now Elvis, James Dean, and Robert Smith all in one."
+  },
+  {
+   "title": "Mike Naumenko Dies",
+   "group": "1990s",
+   "date": "1991",
+   "body": ""
+  }
+ ]
+}
