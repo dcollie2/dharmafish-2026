@@ -218,5 +218,32 @@
   "urls": [
    "https://web.archive.org/web/2002id_/http://www.dharmafish.org/img/young-innokenty-boards-tram.jpg"
   ]
+ },
+ {
+  "path": "img/legacy/thankaboris.png",
+  "match": [
+   "thankaboris.png"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2012id_/http://www.dharmafish.org/images/thankaboris.png"
+  ]
+ },
+ {
+  "path": "img/legacy/bg-noise.png",
+  "match": [
+   "bg-noise.png"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2012id_/http://www.dharmafish.org/images/bg-noise.png"
+  ]
+ },
+ {
+  "path": "img/legacy/bg-demon.png",
+  "match": [
+   "bg-demon.png"
+  ],
+  "urls": [
+   "https://web.archive.org/web/2012id_/http://www.dharmafish.org/images/bg-demon.png"
+  ]
  }
 ]

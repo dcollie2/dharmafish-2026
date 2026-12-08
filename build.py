@@ -347,7 +347,10 @@ def rating_badge(a):
     if not r:
         return ""
     cls = "bad" if r["slug"] == "do-not-buy-this" else f"tier-{r['id']}"
-    return f'<a class="badge {cls}" href="{u("ziggurat/")}#{r["slug"]}">{esc(r["label"])}</a>'
+    mark = ""
+    if r["slug"] == "bodhisattva" and os.path.exists(os.path.join(STATIC, "img/legacy/buddha.gif")):
+        mark = f'<img class="legacy-mark" src="{u("img/legacy/buddha.gif")}" alt="" width="16" height="16"> '
+    return f'<a class="badge {cls}" href="{u("ziggurat/")}#{r["slug"]}">{mark}{esc(r["label"])}</a>'
 
 
 def album_card(a):
@@ -383,7 +386,7 @@ def build_home():
         for c in categories if albums_by_cat[c["id"]])
     body = f"""
 <section class="hero">
-  <h1>The Bodhisattvas of Babylon</h1>
+  <h1>Welcome, pilgrim</h1>
   <div class="lead">{welcome}</div>
   <form class="hero-search" action="{u('search/')}" role="search">
     <label class="visually-hidden" for="q2">Search</label>
