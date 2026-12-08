@@ -374,7 +374,7 @@ def page(path, title, body, active="", description="", wide=False, home=False):
   <div class="masthead-inner">
     <a class="scroll" href="{u()}"><img src="{orn('thangka-boris.jpg')}" alt="Home: Boris painted as a thangka deity" width="250" height="394"></a>
     <div class="brand">
-      {'<p class="kicker">Akvarium for the English speaker · since 1998</p>' if home else ''}
+      {'<p class="kicker">Your English-language source for ridiculously copious, detailed, and biased information on Akvarium</p>' if home else ''}
       <a class="brand-title" href="{u()}">The Bodhisattvas of Babylon</a>
       <p class="brand-tag">{TAGLINE}</p>
     </div>
