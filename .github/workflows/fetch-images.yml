@@ -17,16 +17,20 @@ jobs:
         with:
           python-version: "3.12"
       - name: Download archived images
+        timeout-minutes: 45
         run: python3 scripts/fetch_images.py
       - name: Commit new images
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add static/img scripts/missing-images.txt
+          git add static/img
+          git add scripts/missing-images.txt 2>/dev/null || true
           if git diff --cached --quiet; then echo "No new images"; exit 0; fi
           git commit -m "Add images recovered from the Wayback Machine"
           git push
       - name: Redeploy site
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy.yml --ref main

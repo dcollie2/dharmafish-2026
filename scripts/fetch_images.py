@@ -4,17 +4,18 @@ from the Wayback Machine into static/img/. Safe to re-run: files that already
 exist are skipped. Runs in GitHub Actions (see .github/workflows/fetch-images.yml).
 """
 import json, os, sys, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "dharmafish-archive-restore/1.0 (static site rebuild)"
 MAGIC = [(b"\xff\xd8\xff", "jpg"), (b"\x89PNG", "png"), (b"GIF8", "gif"), (b"RIFF", "webp")]
 
 
-def get(url, tries=4):
+def get(url, tries=3):
     for n in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=40) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -82,28 +83,31 @@ def fetch(dest_noext, urls, cdx_prefix=None):
 
 def main():
     results = {"ok": [], "skip": [], "missing": []}
-    for item in json.load(open(os.path.join(ROOT, "scripts/images.json"))):
-        r = fetch(item["dest"], item["urls"], item.get("cdx_prefix"))
-        results[r].append(item["dest"])
-        print(r, item["dest"], flush=True)
-        time.sleep(0.7)
-    for item in json.load(open(os.path.join(ROOT, "scripts/legacy-images.json"))):
-        dest = "static/" + item["path"].rsplit(".", 1)[0]
-        r = fetch(dest, item["urls"], None)
-        if r == "ok":  # keep the original extension so the build manifest matches
+    jobs = [(i["dest"], i["urls"], i.get("cdx_prefix"), None)
+            for i in json.load(open(os.path.join(ROOT, "scripts/images.json")))]
+    jobs += [("static/" + i["path"].rsplit(".", 1)[0], i["urls"], None, i["path"])
+             for i in json.load(open(os.path.join(ROOT, "scripts/legacy-images.json")))]
+
+    def work(job):
+        dest, urls, cdx, keep = job
+        r = fetch(dest, urls, cdx) if not (keep and os.path.exists(os.path.join(ROOT, "static", keep))) else "skip"
+        if r == "ok" and keep:  # keep the original file name so the build manifest matches
+            want = os.path.join(ROOT, "static", keep)
             for ext in ("jpg", "png", "gif", "webp"):
                 p = os.path.join(ROOT, f"{dest}.{ext}")
-                want = os.path.join(ROOT, "static", item["path"])
                 if os.path.exists(p) and p != want:
                     os.replace(p, want)
-        results[r].append(dest)
         print(r, dest, flush=True)
-        time.sleep(0.7)
+        return r, dest
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for r, dest in ex.map(work, jobs):
+            results[r].append(dest)
     print(f"\nDownloaded {len(results['ok'])}, already had {len(results['skip'])}, missing {len(results['missing'])}")
     for m in results["missing"]:
         print("  missing:", m)
     with open(os.path.join(ROOT, "scripts/missing-images.txt"), "w") as f:
-        f.write("\n".join(results["missing"]) + "\n")
+        f.write("\n".join(sorted(results["missing"])) + "\n")
 
 
 if __name__ == "__main__":
