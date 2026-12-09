@@ -397,6 +397,8 @@ def page(path, title, body, active="", description="", wide=False, home=False):
     </div>
   </div>
 </footer>
+<!-- Page views: GoatCounter, no cookies. Local and file:// visits are not counted. -->
+<script data-goatcounter="https://dharmafish.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """

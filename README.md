@@ -23,6 +23,10 @@ SITE_BASE=/dharmafish/ python3 build.py  # for a project page on GitHub Pages
 python3 -m http.server -d _site 8000
 ```
 
+## Analytics
+
+Page views go to [GoatCounter](https://dharmafish.goatcounter.com) (the same service police-cop.com uses) via a script tag in the page template in `build.py`. It sets no cookies and skips localhost, so it needs no consent notice.
+
 ## Deploy
 
 Every push to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`),
