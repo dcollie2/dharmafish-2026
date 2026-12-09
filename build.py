@@ -721,7 +721,8 @@ def build_albums():
 </article>
 """
         page(f"albums/{aid}", a["title"].strip(), body, active="albums/",
-             description=strip_tags(a["short_review"])[:200])
+             description=strip_tags(a["short_review"])[:200] or strip_tags(a["review"])
+             or f"{a['title'].strip()}: track list and notes on The Bodhisattvas of Babylon, an English-language Akvarium fan site.")
 
 
 def build_categories():
@@ -747,7 +748,7 @@ def build_categories():
 <div class="prose intro">{clean_html(c["description"])}</div>
 {album_grid(al) if al else "<p>Nothing here yet.</p>"}"""
         page(f"categories/{c['id']}", c["title"], body, active="categories/", wide=True,
-             description=strip_tags(c["description"])[:200])
+             description=strip_tags(c["description"])[:200] or f"{c['title']}: Akvarium and Boris Grebenshikov albums, books and films in this category, with reviews.")
 
 
 def sort_key_ru(s):
