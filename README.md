@@ -2,8 +2,8 @@
 
 Live at [dharmafish.com](https://dharmafish.com/).
 
-An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written
-2001–2015 and rebuilt in 2026 as a static site from the last database dump (April 2023).
+An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, started in
+1997 and rebuilt in 2026 as a static site from the last database dump (April 2023).
 
 ## What is here
 
