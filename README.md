@@ -1,5 +1,7 @@
 # The Bodhisattvas of Babylon (dharmafish.org), restored
 
+Live at [dharmafish.com](https://dharmafish.com/).
+
 An English-language fan site about Akvarium (Аквариум) and Boris Grebenshikov, written
 2001–2015 and rebuilt in 2026 as a static site from the last database dump (April 2023).
 
@@ -23,10 +25,13 @@ python3 -m http.server -d _site 8000
 
 ## Deploy
 
-Every push to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`).
+Every push to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`),
+served at dharmafish.com (DNS on Cloudflare, records set to "DNS only").
 Run the **Fetch images from the Wayback Machine** workflow once to pull archived images
 into the repo; it redeploys when done. Albums without an archived cover get a generated
 placeholder.
 
-When the dharmafish.org domain is back: add it under Settings → Pages → Custom domain,
-and set the repository variable `SITE_BASE` to `/`.
+The base path comes from GitHub Pages itself: `/` with the custom domain attached
+(Settings → Pages → Custom domain), `/dharmafish-2026/` without it. A repository variable
+`SITE_BASE` overrides it. If the custom domain is ever changed, re-run the deploy workflow
+so links are rebuilt for the new path.
