@@ -24,7 +24,7 @@ if not BASE.endswith("/"):
 # Public origin for canonical URLs, Open Graph tags and the sitemap.
 SITE_URL = os.environ.get("SITE_URL", "https://dharmafish.com").rstrip("/")
 SITE_TITLE = "The Bodhisattvas of Babylon"
-SHARE_IMAGE = "img/share.jpg"  # 1200x630, made by scripts/make_social_images.js
+SHARE_IMAGE = "img/share.jpg?v=2"  # 1200x630; bump v when the image changes so share caches refetch it., made by scripts/make_social_images.js
 SHARE_IMAGE_ALT = ("The Bodhisattvas of Babylon: Truth. Enlightenment. Akvarium. "
                    "Boris Grebenshikov painted as a thangka deity, on a teal ground.")
 SITEMAP = []  # paths of indexable pages, filled in by page()
