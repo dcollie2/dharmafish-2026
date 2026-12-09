@@ -21,7 +21,13 @@ OUT = os.path.join(ROOT, "_site")
 BASE = os.environ.get("SITE_BASE", "/")
 if not BASE.endswith("/"):
     BASE += "/"
+# Public origin for canonical URLs, Open Graph tags and the sitemap.
+SITE_URL = os.environ.get("SITE_URL", "https://dharmafish.com").rstrip("/")
 SITE_TITLE = "The Bodhisattvas of Babylon"
+SHARE_IMAGE = "img/share.jpg"  # 1200x630, made by scripts/make_social_images.js
+SHARE_IMAGE_ALT = ("The Bodhisattvas of Babylon: Truth. Enlightenment. Akvarium. "
+                   "Boris Grebenshikov painted as a thangka deity, on a teal ground.")
+SITEMAP = []  # paths of indexable pages, filled in by page()
 TAGLINE = "Truth. Enlightenment. Akvarium."
 
 
@@ -32,6 +38,10 @@ def load(name):
 
 def u(path=""):
     return BASE + path.lstrip("/")
+
+
+def abs_url(path=""):
+    return SITE_URL + u(path)
 
 
 def esc(s):
@@ -328,10 +338,33 @@ def tracking_strip():
             f'<span data-birthday hidden></span></p></div>')
 
 
-def page(path, title, body, active="", description="", wide=False, home=False):
+def page(path, title, body, active="", description="", wide=False, home=False, index=True):
     full_title = f"{title} · {SITE_TITLE}" if title else f"{SITE_TITLE} · {TAGLINE}"
-    desc = esc(description or "An English-language guide to Akvarium (Aquarium) and Boris Grebenshikov: "
+    desc = esc(shorten(strip_tags(description), 200) or "An English-language guide to Akvarium (Aquarium) and Boris Grebenshikov: "
                "album reviews, lyrics, translations and musicians.")
+    url_path = "" if not path else (path if path.endswith(".html") else path.rstrip("/") + "/")
+    canonical = abs_url(url_path)
+    if index:
+        SITEMAP.append(url_path)
+    head_meta = f"""<link rel="canonical" href="{esc(canonical)}">
+<meta name="robots" content="noindex">""" if not index else f"""<link rel="canonical" href="{esc(canonical)}">"""
+    head_meta += f"""
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(SITE_TITLE)}">
+<meta property="og:title" content="{esc(title or SITE_TITLE)}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{esc(canonical)}">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="{esc(abs_url(SHARE_IMAGE))}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(SHARE_IMAGE_ALT)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title or SITE_TITLE)}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{esc(abs_url(SHARE_IMAGE))}">
+<meta name="twitter:image:alt" content="{esc(SHARE_IMAGE_ALT)}">"""
     more_active = any(active == p for p, _ in MORE)
     nav = "".join(
         f'<li><a class="pill" href="{u(p)}"{" aria-current=page" if active == p else ""}>'
@@ -359,11 +392,16 @@ def page(path, title, body, active="", description="", wide=False, home=False):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{desc}">
+{head_meta}
+<meta name="theme-color" content="#0e7c7b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{u('assets/site.css')}">
 <link rel="icon" href="{u('assets/favicon.svg')}" type="image/svg+xml">
+<link rel="icon" href="{u('assets/favicon-32.png')}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{u('assets/apple-touch-icon.png')}">
+<link rel="manifest" href="{u('site.webmanifest')}">
 <script>window.SITE_BASE={json.dumps(BASE)};</script>
 <script src="{u('assets/site.js')}" defer></script>
 </head>
@@ -572,7 +610,8 @@ def build_albums():
 {album_grid(allalb)}
 <p class="empty" hidden>No albums match.</p>
 """
-    page("albums", "Albums", body, active="albums/", wide=True)
+    page("albums", "Albums", body, active="albums/", wide=True,
+         description=f"Every Akvarium and Boris Grebenshikov album, book and film on the site, {len(albums)} in all, with reviews and track lists.")
 
     for a in albums.values():
         aid = a["id"]
@@ -699,7 +738,8 @@ def build_categories():
 <h1>Stuffography</h1>
 <p class="intro">Reviews of all the Akvarium-related stuff we could find, from the Original Line-up through the bootlegs, books and oddball spinoffs.</p>
 <ul class="cat-grid">{"".join(items)}</ul>"""
-    page("categories", "Stuffography", body, active="categories/", wide=True)
+    page("categories", "Stuffography", body, active="categories/", wide=True,
+         description="Reviews of all the Akvarium-related stuff we could find, from the Original Line-up through the bootlegs, books and oddball spinoffs.")
     for c in categories:
         al = albums_by_cat[c["id"]]
         body = f"""{crumbs(("categories/", "Stuffography"), (None, c["title"]))}
@@ -734,7 +774,8 @@ def build_songs():
 <label class="check"><input type="checkbox" data-only-translated="#songlist"> Only translated</label></div>
 <ul id="songlist" class="songlist">{"".join(rows)}</ul>
 <p class="empty" hidden>No songs match.</p>"""
-    page("songs", "Songs", body, active="songs/")
+    page("songs", "Songs", body, active="songs/",
+         description=f"An index of {len(songs)} Akvarium and Boris Grebenshikov songs, with Russian titles, English translations and the albums they appear on.")
 
     for s in songs.values():
         sid = s["id"]
@@ -795,7 +836,8 @@ def build_translations():
 <label class="check"><input type="checkbox" data-only-ivanov="#translist"> Only Ivanov’s Beatles</label></div>
 <ul id="translist" class="songlist">{"".join(rows)}</ul>
 <p class="empty" hidden>Nothing matches.</p>"""
-    page("translations", "Translations", body, active="translations/")
+    page("translations", "Translations", body, active="translations/",
+         description=f"{len(translations)} English translations of Akvarium and Boris Grebenshikov lyrics, by the site's community of translators.")
 
 
 def build_musicians():
@@ -818,7 +860,8 @@ def build_musicians():
 <h2>Everyone else</h2><ul class="songlist">{"".join(li(m) for m in rest)}</ul>
 </div>
 <p class="empty" hidden>Nobody matches.</p>"""
-    page("musicians", "Musicians", body, active="musicians/")
+    page("musicians", "Musicians", body, active="musicians/",
+         description=f"The {len(musicians)} musicians who have played in Akvarium or on Boris Grebenshikov's records, and what they played on.")
 
     for m in musicians.values():
         al = []
@@ -852,7 +895,10 @@ def build_musicians():
   {f"<h2>Appears on</h2>{album_grid(al)}" if al else ""}
 </article>"""
         page(f"musicians/{m['id']}", musician_name(m), body, active="musicians/",
-             description=strip_tags(m["description"])[:200])
+             description=strip_tags(m["description"])[:200] or (
+                 f"{musician_name(m)}" + (f", {m['plays'].strip()}" if (m["plays"] or "").strip() else "")
+                 + ", on Akvarium and Boris Grebenshikov records"
+                 + (f": appears on {len(al)} album{'s' if len(al) != 1 else ''} on this site." if al else ".")))
 
 
 def build_ziggurat():
@@ -866,7 +912,8 @@ def build_ziggurat():
 <h1>The Pilgrim’s Ziggurat</h1>
 <p class="intro">The recommended path through the albums, from the first tier for initiates to the summit for Bodhisattvas, plus a warning list at the bottom.</p>
 {"".join(tiers)}"""
-    page("ziggurat", "The Pilgrim’s Ziggurat", body, active="ziggurat/", wide=True)
+    page("ziggurat", "The Pilgrim’s Ziggurat", body, active="ziggurat/", wide=True,
+         description="The recommended path through the Akvarium albums, from the first tier for initiates to the summit for Bodhisattvas, plus a warning list at the bottom.")
 
 
 def build_wishes():
@@ -880,7 +927,8 @@ def build_wishes():
 <h1>The Wish List</h1>
 <p class="intro">Stuff we think ought to exist. Manufacturers, take note.</p>
 <div class="wishes">{"".join(items)}</div>"""
-    page("wishes", "The Wish List", body, active="wishes/")
+    page("wishes", "The Wish List", body, active="wishes/",
+         description="Akvarium stuff we think ought to exist. Manufacturers, take note.")
 
 
 def build_pages():
@@ -889,7 +937,7 @@ def build_pages():
             continue
         body = f"""{crumbs((None, p["title"]))}
 <article class="prose page"><h1>{esc(p["title"])}</h1>{clean_html(p["contents"])}</article>{ivanov_entries() if slug == "ivanov" else ""}"""
-        page(f"pages/{slug}", p["title"], body)
+        page(f"pages/{slug}", p["title"], body, description=strip_tags(p["contents"]))
 
 
 def ivanov_entries():
@@ -937,7 +985,8 @@ def build_guestbook():
         return f' · <a href="{esc(url)}" rel="nofollow ugc noopener">{esc(label[:50])}</a>'
 
     rows = "".join(f'<li><a href="{u("guestbook/" + y + "/")}">{y}</a> <small>{len(by_year[y]):,} posts</small></li>' for y in years)
-    page("guestbook", "Guestbook archive", f'{crumbs((None, "Guestbook archive"))}<h1>Guestbook archive</h1>{intro}{yearnav(None)}<ul class="gb-years">{rows}</ul>')
+    page("guestbook", "Guestbook archive", f'{crumbs((None, "Guestbook archive"))}<h1>Guestbook archive</h1>{intro}{yearnav(None)}<ul class="gb-years">{rows}</ul>',
+         description="The guestbook of the old dharmafish.org Akvarium fan site, year by year.")
     for y in years:
         items = []
         for g in by_year[y]:
@@ -948,7 +997,8 @@ def build_guestbook():
                          f'<span class="gb-meta"> · <time datetime="{d[:10]}">{d[:10]}</time>{site_link(g.get("url"))}</span>'
                          f'{f"<h3>{subj}</h3>" if subj else ""}</header><div class="prose">{clean_html(g["message"])}</div></article>')
         page(f"guestbook/{y}", f"Guestbook {y}", f'{crumbs(("guestbook/", "Guestbook archive"), (None, y))}<h1>Guestbook {y}</h1>'
-             f'{yearnav(y)}<div class="gb-list">{"".join(items)}</div>{yearnav(y)}', active="guestbook/")
+             f'{yearnav(y)}<div class="gb-list">{"".join(items)}</div>{yearnav(y)}', active="guestbook/",
+             description=f"Messages left in the dharmafish.org Akvarium guestbook in {y}.")
 
 
 def build_sections():
@@ -1006,7 +1056,7 @@ def build_sections():
 <div class="prose intro">{clean_html(sec.get("intro", ""))}</div>
 {jump}{filt}
 <div id="seclist" class="{cls}">{"".join(parts)}</div><p class="empty" hidden>Nothing matches.</p>"""
-        page(slug, sec["title"], body, active=slug + "/")
+        page(slug, sec["title"], body, active=slug + "/", description=strip_tags(sec.get("intro", "")))
         for it in sec.get("items", []):
             if inline and not it.get("article"):
                 continue
@@ -1014,7 +1064,7 @@ def build_sections():
             body = f"""{crumbs((slug + "/", sec["title"]), (None, it["title"]))}
 <article class="prose page"><h1>{esc(it["title"])}</h1>{clean_html(content)}
 {f'<p><a href="{esc(it["url"])}" rel="noopener">{esc(it["url"])}</a></p>' if it.get("url") else ""}</article>"""
-            page(f"{slug}/{it['slug']}", it["title"], body, active=slug + "/")
+            page(f"{slug}/{it['slug']}", it["title"], body, active=slug + "/", description=strip_tags(content))
         SECTIONS.append((slug + "/", sec["title"], sec, slug))
 
 
@@ -1035,7 +1085,7 @@ def build_search():
 </div>
 <p class="search-status" aria-live="polite" data-search-status>Type to search. Works with Russian or English, and ignores ё/е.</p>
 <ol class="results" data-search-results></ol>"""
-    page("search", "Search", body)
+    page("search", "Search", body, index=False)
 
     idx = []
     for a in albums.values():
@@ -1173,7 +1223,26 @@ def build_404():
     page("404.html", "Lost in Babylon", f"""<section class="hero small"><h1>Lost in Babylon</h1>
 <p>This page isn’t here. Maybe it never was; maybe it went the way of the Original Line-up.</p>
 <p data-old-redirect hidden>This looks like an address from the old site. Taking you to its new home…</p>
-<p><a class="button" href="{u()}">Back to the start</a> <a class="button ghost" href="{u('search/')}">Search</a></p></section>""")
+<p><a class="button" href="{u()}">Back to the start</a> <a class="button ghost" href="{u('search/')}">Search</a></p></section>""", index=False)
+
+
+def build_meta_files():
+    """robots.txt, sitemap.xml and the web app manifest."""
+    with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(f"User-agent: *\nAllow: /\n\nSitemap: {abs_url('sitemap.xml')}\n")
+    urls = "".join(f"  <url><loc>{esc(abs_url(p))}</loc></url>\n" for p in sorted(set(SITEMAP), key=lambda p: (p.count("/"), p)))
+    with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
+    manifest = {
+        "name": SITE_TITLE, "short_name": "Bodhisattvas",
+        "start_url": u(), "scope": u(), "display": "browser",
+        "background_color": "#0e7c7b", "theme_color": "#0e7c7b",
+        "icons": [{"src": u("assets/icon-192.png"), "sizes": "192x192", "type": "image/png"},
+                  {"src": u("assets/icon-512.png"), "sizes": "512x512", "type": "image/png"}],
+    }
+    with open(os.path.join(OUT, "site.webmanifest"), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, indent=1)
 
 
 def main():
@@ -1190,6 +1259,7 @@ def main():
     build_home(); build_albums(); build_categories(); build_songs(); build_translations()
     build_musicians(); build_ziggurat(); build_wishes(); build_pages(); build_guestbook()
     build_boris(); build_search(); build_birthdays(); build_404()
+    build_meta_files()
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     n = sum(len(fs) for _, _, fs in os.walk(OUT))
     covers = sum(1 for a in albums.values() if cover_file(a))

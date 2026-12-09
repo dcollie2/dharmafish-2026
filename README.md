@@ -39,3 +39,12 @@ The base path comes from GitHub Pages itself: `/` with the custom domain attache
 (Settings → Pages → Custom domain), `/dharmafish-2026/` without it. A repository variable
 `SITE_BASE` overrides it. If the custom domain is ever changed, re-run the deploy workflow
 so links are rebuilt for the new path.
+
+## Share image, icons and search metadata
+
+Every page gets a description, canonical URL (on `SITE_URL`, default `https://dharmafish.com`),
+Open Graph and Twitter card tags pointing at `static/img/share.jpg` (1200×630), plus PNG icons
+and a web manifest. The build also writes `robots.txt` and `sitemap.xml`; the search page and
+404 are marked `noindex` and left out of the sitemap. To change the share image or icons, edit
+`scripts/social/*.html` and run `node scripts/make_social_images.js` (needs Playwright), then
+commit the PNG/JPEG files it writes.
